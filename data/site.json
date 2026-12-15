@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T14:14:20.456Z",
+  "generated": "2026-12-15T13:58:49.903Z",
   "artist": {
     "name": "Taylor Swift",
     "full": "Taylor Alison Swift",
@@ -436,7 +436,7 @@
       },
       "releases": [
         "deezer-874936972",
-        "deezer-321177137",
+        "deezer-72093192",
         "itunes-1440932737",
         "itunes-1860454442",
         "itunes-1445940437"
@@ -996,6 +996,8 @@
       "copyright": "℗ 2022 Taylor Swift",
       "genre": "Pop",
       "via": "apple",
+      "recordType": "ep",
+      "deezerUrl": "https://www.deezer.com/album/289970772",
       "kind": "EP",
       "year": "2022"
     },
@@ -2070,15 +2072,16 @@
       "year": "2008"
     },
     {
-      "id": "deezer-321177137",
+      "id": "deezer-72093192",
       "title": "Taylor Swift",
       "date": "2008-03-18",
       "trackCount": null,
-      "art": "https://cdn-images.dzcdn.net/images/cover/c348f0674950983e45a3baab3c027b62/1000x1000-000000-80-0-0.jpg",
-      "artSmall": "https://cdn-images.dzcdn.net/images/cover/c348f0674950983e45a3baab3c027b62/500x500-000000-80-0-0.jpg",
-      "url": "https://www.deezer.com/album/321177137",
+      "art": "https://cdn-images.dzcdn.net/images/cover/e9dd628cc4dd15850a13b4151cce9075/1000x1000-000000-80-0-0.jpg",
+      "artSmall": "https://cdn-images.dzcdn.net/images/cover/e9dd628cc4dd15850a13b4151cce9075/500x500-000000-80-0-0.jpg",
+      "url": "https://www.deezer.com/album/72093192",
       "recordType": "album",
       "via": "deezer",
+      "deezerUrl": "https://www.deezer.com/album/321177137",
       "kind": "Single",
       "year": "2008"
     },
@@ -2358,136 +2361,70 @@
   ],
   "news": [
     {
-      "title": "Sabrina Carpenter’s Micro Minidress Gets Dior Upgrade for Taylor Swift’s Birthday",
-      "outlet": "AOL.com",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbW5ROUJ6RjNzUG9PejhMbExwamJSVDZMSGhyTjlZXzlwd1c3V2dibjV3djZwTGZKOFpWT1R0c09WbnY3OEY5NWJFR19BaVQ5c0JBVXdVYXlmMlFWS21DSm1saC1oSTVtMC1Xa1hFWXJmSzM1VFNud0w5Zzh5bVMtWTh1eXpFUW1RZFE?oc=5"
+      "title": "Blake Lively spotted out for a walk after her former friend Taylor Swift’s birthday with other stars",
+      "outlet": "Українські Національні Новини (УНН)",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMUpWVGFFcTdZdjdQeHlhMUwyWUNZNUg4WjZaZ0hkbjdDRHRFZjNHbHJrUkxkRHZOb3hsZFVOUHYxZ21LWDNVVmxEWVlDMkRSM0Z1YlNTcFAzRWZkT0pyc2FQU25NYUVMS29nc2FBLVFfYkNWbXFMVmRyblFrbmwwbXRZdlJidDh3ZHJOZzZtSC1qaGZKM001MzVkcTFQSi1fWEdQRFVZR0hHQklpQnJhVzNKUUh0R01hY29UYThLd9IBvgFBVV95cUxOYjJCSGtwdG5JemFOMDNDMmNxelZoMGIxVm5vZm81OGdHTWRab3ZsdHVVTktPVnBLTzhpTkZJaDdpd0w3MjBMakFBSG04ZUx4ZnpkX2VGLVRoNldNdWxkVzBOaFJIZG54dUVMVnp0ZFNtNUQxbVlMcWdfSUZsRGh6LUFFM3lzU0V3cHgzQUdXVDlGNUJlNzVfXzhyRWxiYmpMZjhrSUFYVUs5eEtjZk9qR1l0QVd4azBDb3U5UHVR?oc=5"
     },
     {
-      "title": "Taylor Swift’s $23K De Beers Earrings Outshine Her Silk Micro Minidress",
-      "outlet": "AOL.com",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOHlocWZwT2lyaXBZMW5sNGNnZlY4M0tSTmo5OG9pSWFGMHJWaExORndOcFBHYWxkRzdWb3RWQmVGU1g1cFowLUc3b0VQdUJXSmFGMXhmR0hhWjlpbHlraWR1MGtSalozYk9WYXVYeVlPTkZWZ19hWXpFV0RhSnhzeQ?oc=5"
+      "title": "Watch Taylor Swift fans speculate pregnancy over baby blue dress - TMZ on TV",
+      "outlet": "FOX One",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZDU4THRuNFN3Q1FJNTllYXRQclJSU204Rlk4ODBUUUFoYnBEV1Y5ZVMwbG9uWEw0dkM2bThUNkpKSnVpRGFfUHFlM1ZrWmhreFV1WmFCUWwySTJCUGFSd3d1azVjcklxMzRDVXJ4YVEzVUFyRU1uVjV5YzFqVzQ4SklJMHVhc29zbFRTUnBzakE0TEJQRkIwX194UDQ5RlZzcmdBWmgyazdkNlNqR1U4?oc=5"
     },
     {
-      "title": "Taylor Swift Has Enchanted Birthday Dinner With Karlie Kloss, Lena Dunham, Jack Antonoff and More",
-      "outlet": "E! News",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSXg0bnh3ZDY4OFZ4X216VjFrYjd6c3V1czdKWkxCZTZVNGs2MHhRLUc5dGN2dkRMbElSYUY5Wl9mWWVqOUtoaG1rYllwR2hrZ0Zlc25ERHc0Y29YVVFlNTZ3UWFpQWlnXzBRT1NlWFF2dldsamVnZnAtNHJwNFp0bmxZRWVOYVloZm9VdjA5QmRVR3NEVndRSkpmeGJPUk9DS2tKVm11NkE?oc=5"
-    },
-    {
-      "title": "Taylor Swift Shows Off Golden Shoulder-Length Curls in Sweet Throwback Photo While Celebrating 37th Birthday",
-      "outlet": "InStyle",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRlkwUGotTHg2ZUZvMTRZdng1NlFXZTBnbElXWVVONURLWlNEOXlyN2lzYTF3eXl0a3pBRTFFVVp3bEw5RURfSDJpYVJnX3YySm9aQ0VoZ3Z6bGQ5OUVtYjViS2w2djhQbzBhckt3TDNDZEpqWjE1WTJRT2pxRXdYU3dTcEY4SlQ1VkpLTnRaamZNYnN5X0piR2o2OUM?oc=5"
-    },
-    {
-      "title": "Why Taylor Swift sent McLean flowers after ‘All Too Well’",
-      "outlet": "Gulf Today",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTURMNk84NDN2TzdzaTN2ZV9PblJmNUNBWk1DSHRkZFdwZC1RT05BWm5lOVZmMXNXcXNSMWFPTFhaRWduQkJHSnQ4dnFpWmtUYjJka2hUZkpHdE1nR3BaSTF2aXRDcGU4eU1ja3VFUWZndUU3dVhoT1ZpTGNFc3dPTFR6SUlmOGJDZ0FLWGRHRmd6bndYUFEwa1NVRE1SUTMx?oc=5"
-    },
-    {
-      "title": "What was Taylor Swift's 37th birthday wish? Her message to fans, and how she spent the day",
-      "outlet": "Nacionale",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVXp0SkFWeWs4cG03NFRWNVlwQjYxWDIzT21wb0xSWXpSQy1SY0JLVVdxZkRyc2hLX2tHdGJLUm1JUDhaOEROTEE2UEZVSjBUSkIzcUtxNVFldlFRNGd0akVWMlp6NHZXODhhRTcxWXNZV1ZRbDVoeUc4bnNKMHRHclNTN0RfSGZWeWMtcXc2SHljTzhyckRiellrN20?oc=5"
-    },
-    {
-      "title": "HAPPY BIRTHDAY, TAYLOR! 🎂💗 Taylor Swift expressed her gratitude to everyone who greeted her on her birthday through a heartfelt message on her Instagram Story on Monday. “Thank you so much for the birthday wishes!! I love you guys. Happy Holidays! My wish is that someone makes you feel as special as you’ve made me feel today,” the singer wrote. Taylor turned 37 on December 13, 2026. (Instagram/Taylor Swift)",
-      "outlet": "Facebook",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVkxpMmoxXzd3dlhXN0VfTHI4ZWYzWkJJUTI2eGNjenozYmFUWWxBVnZUS0F1SVMybWk5WjFpVlkwM3dYUHZmNEZ3SFNxblhWQVBPdzBob1U1bUZrNHg3dFRjdkV2aXc3UXpLZDlXaEt0OTBuZEItM0YyUFdVdloxS0ROSHAxZUNBV25sSmFYODZPZ3g1UklBMGFRWVV5OVJTdExBMnAwcEttb0Ewdl9NWnk5cWYtTnZ2R3hPSXNaU3gwZFdnSnJPZjc5QUVCZmVBLUloWlozb0dxTG1Q?oc=5"
-    },
-    {
-      "title": "All the celebs spotted at Taylor Swift’s 37th birthday dinner in New York",
+      "title": "Gigi Hadid Was Spotted Carrying a Hand-Drawn Card from Taylor Swift’s Birthday Party",
       "outlet": "Cosmopolitan",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMENlbWM5d2p3SktpblFQY2VFcVFiM3l4UFJKS2w1MlhZZGpiRTZ6OFRFbkpuWGt1YmtIcWxoM1JzRUxSaFM4aHZfZHlONl9KSHdSMDlQSFZVUUk0S1o0VjJnalVqUTVodGJxWjBHeFYxY1JDQ0Nxb1VOdDhzQTE0NkVOQk1BVExIZmdwMmVEaENlbTdJ?oc=5"
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ1NHRFRMV2tpZ0oybTl3WHdhZm5wanpuekppbENKdU9iWWw0b21KcERneDdoY09XSjE2ZThsYUd6a3JqZ1VEYUtTRHgydGN1c0xNNV95UGYyZkJfWFhPaVRRVTdfeS0zY3hUM0c5cklGWnozUndTd1pvb2xPZzNXRDd1NlBPcTRLTUVVanBiR180bDlxdHVWRVgyallGeFU?oc=5"
     },
     {
-      "title": "What's next for Taylor Swift after her 37th birthday? An Oscar shortlist, the Globes and the Grammys",
-      "outlet": "Nacionale",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWFJzUmlVbFUxbGlGbXJoVUVEYjZZdFZpcHVZQXkxaUV5VE4wQ3dVeEpOUjhRcGJxdU51cU5OV0F2cVYxeHlHVzliMC1FUXN3ckF3YXRkRmxIX2gxY3pPc08zSnBRdWZZNHJBZkVBeUJ3NE9FbFROaERla2I1WUtNSWwyMTVwZUdndlRjR2M1TE8zVWp3NWlXSXlWbTRtOVVXdVhBV3Q2SWlfOHJFUHFORHZWcTdjNzBFUENONjZhbVc?oc=5"
+      "title": "Inside Taylor Swift’s 37th Birthday Dinner, Including Two Surprising Guests",
+      "outlet": "ELLE Australia",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM3BfZllVdThZQXlRYkxkMUxNNmFnbm5YeXRHVzEtNTM2ZFUxbmU3cFAtWHFQZTdrbGZLV09UR2Q5eWI3dzN1LUhxdHlaTTBacFBJWC1FbVBtQW13d3NMbk1GWHVvVzNBajdMQ3liMUhVWEVBTFhQR29BeUtkSHdIbGpwaVc?oc=5"
     },
     {
-      "title": "Taylor Swift Celebrates 37th Birthday With Adorable Throwback Pic, Shares Emotional Hope for Fans",
-      "outlet": "Us Weekly",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRHZ0N2VDRGNtaGUwWS1yeG1xRjBwTWtUX0tQSUhzeldXSFFQeE9HZW5EZ3dWVS0xa0hEbzRUREFOQnBkY0N1Q0ZJYm54Tld1ajlVZDFKeHRzN0hMSGdtTzczUmhJNmQxbEpOOThpUzRrQ0RCR3RiQ3hPZjNZTkdGSHdZNUZINXpqQ3kwTTJNUHc0eWE4NEFieG1PYU5WeWw2d3Vzdk1YSFpOUVF1Y2xQREdZX0FNUU1qYVFYUnpiMk5hemJpMzRWcGNlNTRDQnoxR1BMZ2JXUmNSMzRX?oc=5"
+      "title": "Taylor Swift Found the Perfect Aquazzura Shoes to Match Her Icy Blue Prada Birthday Dress",
+      "outlet": "WWD",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa3lJSFBla0dIVk82cTRoTXVDTXFMbFpBWlRKXzZjR0o2N3hrV0xwM0ZDaXlScG93WEstVUY4N2pXYjl4Qjl4TjhjQXpTQ19SVk9wODB3N1BkSFh0Rk9aQWIyWUJHV3NDeTlHY2t6dTU4UlAxYXlkVFVmNVNxTFZ0STdhMF9hV1RNdEQ4TDVuVzRXV2NTSlE?oc=5"
     },
     {
-      "title": "Taylor Swift celebrates 37th birthday by sharing adorable childhood photo",
-      "outlet": "Yahoo",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN2ltSDhHT3ljdXFjZTY4VzZIQnI0MlNwRGNxbFdrUktFVXp2YlA4NURObXRmNmJ5N21ZNWJESmp3dzZlbW1paHRwX3dJODAwYkQxcDdQNHdJRV9qQ3k0eFlIcGZEQTFSWl93Vkg3X2x2SElYX21ybTRYamZrUVRIVGNPMDZ4OXZmZm5hZzhzYw?oc=5"
+      "title": "Taylor Swift’s Icy Birthday Dress Has Us Rethinking Our Winter Neutrals — Inspired Styles Start at $32",
+      "outlet": "People.com",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wdzgzb2Qza1ZNUUsxYlN5ZnZCSFBhRjBhNUIwS05LQ2cxWUdMVG5qdzl2LUhoVlgyc2otcXdIZlB2bWZLbThKNU03UGh6NUFHaUhnZ3dhZmxXcU40V0h2bkpRQXpRcVNKd2tSZ2tMODhaZ29haWFlTVhESjdpaVU?oc=5"
     },
     {
-      "title": "Taylor Swift Makes Micro Minidress Fall-Friendly With $2K Sentaler Coat",
-      "outlet": "Yahoo",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSGVoeUc4dnBZMGZLdHNuVTZCUFFPckdZZE1OYVAycjZYbFNQdUJUUGhhdDhmRjBGR29sOG5qZFpnRWwxZHEteVA2NV9CcmF0RFM5Nk14OE9HRC1jNk9rdl9yVGsydlEwRjdfcFNkazRub2JLd0hYVl9FQ1BJdTExcGk0NUNoalpqTHVTZjMzVXR1c2JwYXJVczhqSHBWWjNjXzBhaHl2T2V1LWJXMFRpVGtB?oc=5"
+      "title": "Taylor Swift, Oprah among celebrities spotted at restaurants this week",
+      "outlet": "Centre Daily Times",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sWTBPM0tTTWNONkMzOFl0Q21jRndnQ2RLRUZEaFJEcFFwR2otUUdmaElZZDgyVm9OSW92Ym1GUldOa2tGWVo2QWhBQ1hZeTl2eXJTUkIyT09BV3dVZ0J2bW1tR2lzU1gyZUgwSlFhWDA?oc=5"
     },
     {
-      "title": "Why Travis Kelce Wasn’t Spotted at Taylor Swift’s Celeb-Packed Birthday Dinner in NYC",
+      "title": "Taylor Swift Incorporated Another Bow Into Her Birthday Outfit and I’m Convinced It’s an Easter Egg",
       "outlet": "Cosmopolitan",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ0FSQjBiUkVtQlpCalJrbzFkbUIzdVUtSUR5MHg5WGZXQ3l0bE00SDV6dFEyTmVJY0h1blZmVnZ0eTJrN3A2Vlh0TWJtbF93N3lFSjFwSENsbUhlWnI4UE5DT1dVc09reVJIdklOWmppT2pYbzl6cG82anJ3dFFNZVUyYVdkRHNtbzZxcmZNSE5nOHlNSVJWUGRGQkxyZ2pHaWVoaTBBLWIwS0NBVklneFB3X0I?oc=5"
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTmwxNDBLQkZRMkRzZUdiVmthSlZQN25GUkhYLW5YQVhGeGVWTzNTREQtMVRzc1JDbjZLWGZ5OEx0cS1YUUJ4VGRaaHU0aGlxbGY2LW1IMmR6Y1pIbm5zRmlpREY1Z1J6MzlEYXN2ZElQZVh3RlB6Z3dxTU1wWEdjaW1jMUc0OWlmRnlMR1VjSDltUQ?oc=5"
     },
     {
-      "title": "Taylor Swift shares birthday message after Travis Kelce’s big game in Chiefs loss",
-      "outlet": "Yahoo Sports",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQS1JM3FrTmFKQXV2TkhlSVNQMzllb2Q0X2JPLUNFcVJsRTA5OWxfdmRObGprcjZWM0x4V1hnZERFbkNkckxJTjVldGxTZUxQRmNNNkprUm04SWJLYkZId2pKUTFNdjh4bVlDMGFJUWZEY2dPVTdHMTZLN2JELWFRdWFUMV9uT2tTcmUyT003QVBlS28?oc=5"
+      "title": "The year in culture: From Taylor Swift’s wedding to a Hollywood megadeal",
+      "outlet": "NBC News",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUkwLWN0cGpWbTdnYkZHSWFmTU43TDJiQldBd2VmSHJnSmlhdV80Y00zdXdxQXpLTndiYkxPZ3N5N1dyRnhBcHhQYUxlVWFUT3E1R0xSa1VQVVRCQXFuQU9YRTNUallXXzl6VWtNNk1SaWxobUN0c0kxVDNEc2VuY1FvVGVlRUE0eF9NWTBxM2JPZG1jUEJOR3pWNC0?oc=5"
     },
     {
-      "title": "Taylor Swift Celebrates 37th Birthday With Rare Childhood Photo and a Message to Fans",
-      "outlet": "JubileeCast",
+      "title": "Taylor Swift’s pregnancy rumours are out of control and her fans are letting her down",
+      "outlet": "The Independent",
       "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVTRnNWJJejFGUGhwWXlLNG5QN01CWHE4ZTJSNExkcHl2NGdFQ0tHSXBrdUVMeng2cndoaGpGc251LWVGeC04WHczNE1WRXZIUE5qUGZxUHctRjFZUXFZeUN5MzNudkNUbFdOb09uU2xwaDczTEp6WjNvM1hhWTF0OE5FYVhnS1dWbzl1anV6WTQ2SHlYOTJrSFFjNWw1X04yRzNpeTBxcE91ZXJSeHNzdUM2SElZaTROV2tTVWZPeGNhUGJmbG5BQ3UwellhV2N4VVl4U1NBWnI?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQjFsSmZrbDZmdDl0N21VeUVrUTFiMEtWbGhoWEsyTl9nX2hLY3pLMkRlbktfT0pyeWZTOFVtVE9IaFNOdnVwYjJkR285QURQZFdCNWd3RUd2Tm41S0szb2R4VGVJTWRScjNmZzY0LVljNVlWbEttVlU3Ym4wVFVWSzU4eHBhWUNkdHdYbklUSXR5S00wVzBKWDhPMlNZd1R0QWFwTC1naGRoMU15by1zMENuN3c?oc=5"
     },
     {
-      "title": "Randy Newman Turns Viral Taylor Swift Moment Into New Song",
-      "outlet": "Power 106",
+      "title": "Karlie Kloss Wore A Lacy Red Dress To Celebrate Taylor Swift's 37th Birthday In New York City",
+      "outlet": "The Zoe Report",
       "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSnh2SUF3ZUp2Sldyc3Zoemx5ZkNPc0ZtdWRQRlNXY0pTTHBWMXg1T1VjSU9MOGJyMHNFX2hQZXZ2dW1UcWUxU0gyYTdvWUpjSVJsU3lqd2F6QmNsX2ZNWVpCTHB5VFpjcEFtOW9GOEM2OWF6bWVMa1FQNVZ1bGY4Z1BVQW1zWkZMdUdSN2JWZWNudXZGV01wZHZIQQ?oc=5"
-    },
-    {
-      "title": "Taylor’s Starry Birthday Party Has All The Christmas Outfit Inspiration You Need",
-      "outlet": "British Vogue",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fSF9GWkszbFFQbW8wOEh2QkxEenJ3OU01a2VoSi1vSGlURmFhc2pDM1NJb01zMGt1LXJCcmN6NF9KMk5XaXNqOVdFalZQQVdGOGxQVWdYY1NydzJ0a2l4SXZkOHFzOVFDLUJRSVFNUTJfLTQ?oc=5"
-    },
-    {
-      "title": "Taylor Swift shares heartfelt birthday message after Travis Kelce’s Chiefs defeat",
-      "outlet": "Yahoo",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbTZBem10VWxuQk1HRUpXVnhGeUlhd2tQb3J5b3lUWE8tbE96R2dXVk45SnZ2ZFdsai1UcURkeU84MkVTMUVMbXlTUjhXSHJPVVVQUUJ5VWQ0emg1YVdFZnNoVnVPelVpUi1xUExUUEJ3MlhWQ1o0UDRHSnlFOFlmMVVLbFNXZzA1QXJ4TXdHTzViRENEYkVhRDFtcWViQ1k5cnpFVUJnZGR1Ti1h?oc=5"
-    },
-    {
-      "title": "Why Travis Kelce Skipped Taylor Swift’s Birthday Party in New York City",
-      "outlet": "IMDb",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMOGlrLUJCRkJEbWlIRVdrdEFrazR2VEhxX1Zjajc4c1A1Wl9JcmJhb24wRTRQOW14NEstME93SmMtWTRBVmVaYWMxRktCRjJuVmZEM3BuN05JSS16Z3BNUlBhbVluZw?oc=5"
-    },
-    {
-      "title": "Gigi Hadid, Sabrina Carpenter and more attend Taylor Swift’s 37th birthday dinner in NYC",
-      "outlet": "t2ONLINE",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPY0VsVTlySWNYUEd3bk9aY2g5SDNEOUVRRnpXQUtLLUFINTZCQWt0VDZBRDIzRzN6NEJxX09Vck95YmZqYXdlTTk1SmhRalhveUJPY05YNXVXNlpzM0V3MmF6RFlQRDZKQy1JVDRjb25KQkFPZVo5UnZuYi1SNWJvNWhXMTV5b1pWQXRsTlBDbXkxSUFqSzZVdGJoNl9Ta2pRUHpjRGJGMy03U3Bub1JSTld4bVhTV0E1X2xpVkt1T3RKVHY1Z29mTGtRRy0?oc=5"
-    },
-    {
-      "title": "Taylor Swift celebrates her 37th birthday in shimmering blue minidress and statement white coat",
-      "outlet": "HELLO!",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNEd2c041ZVNuQnR3WjJmVWZmYVRGTkdkbklIT1FuNDgzTTB5WDFleWluMWtfV3FsWFVFc0d4Vm1Fc1BfR3NvZ2dqLXlWQnFBTGdnbXZjWlJrUjBrVUI0R3ZhZnRhT0JuV0dhNXFkTnRCWHQ0UGZlNDlkUlVPWW0xQV84MVpKR2dzVEQ2c2FsZlN1ZlV3bXJzcWd2cnVJbFhTS0R5UTVCMFdTdk12dnFIR1VlaUMxZEdzYTdlak5kMHNvbGxHZkpkTWFjMA?oc=5"
-    },
-    {
-      "title": "Taylor Swift shares rare photo on her 37th birthday",
-      "outlet": "KarloBag.eu",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSTBoSERYWFBNWlVzRWF2MHp4OEFYTTJ0UE5qYjdvNUNGeXZ6Rm4xNjg5ZHAxVkNWSmtzeEpxR2RRWjFPNVM2SU5waWlrdVNycS1oYUJNbWUxUy1QSkFFNUdTSG5LSXlNb285OFhTRERFQ1pBVWpsS2F4YXNpTjFzNnJ6ZU9aTGN0ZVRJdVJXXzRzZ1ZZX3gwY0J4UExkcnh3TlpFWkJwY1prbXpRNUV3YWM3WFZQQ2tUTmlwSTRINzBtQQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeFZ6dGQ1V3hZQjFXUWI4bTdHQW4xS0ZBSjhUdlU5bHd1bHQxT0Y3ekJDOThPVW1UMlE5OFNBNllyb21jaFFwSE9hVFlVOEc0R1dWbHFJb3IyQXlXVk1vNHlFSTVjajl1WUZCblM1elcxemxoWVNrRU1EZTFfcERUZWZDQQ?oc=5"
     },
     {
       "title": "Taylor Swift shares emotional message with fans on 37th birthday as her husband Travis Kelce makes history",
@@ -2496,10 +2433,76 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWmx1THViRWpYUXlvaHgtcmFIRUVtaUNfU2hmdzQtLWRuVklNNVk0clhWMzhBaXN5akZETUNYaGhWRE5NTnRjaUtrRFlkYTlwaTZMdDdNQ1FJRHlBeVVDeVhGaW1jZUtRU3JtRVE4SWVBdlIyS2Q3N3Z3WDcyWWtVaWpDUWpicG8xcFROWUFwQ0UyY3JjZWt0YVdzVkkxUmFpeXdBOGl0STI4TUV6WmNIR3p2eTUzZWVOX0Vub1p0SzJ2NXpOZURyRUVaWmQ1emJmb001VktDNG95cEphTzViVw?oc=5"
     },
     {
-      "title": "Taylor Swift’s 37th Birthday Wish and the Childhood Behind “Christmas Tree Farm”",
-      "outlet": "Indie Boulevard Magazine",
+      "title": "Brad Paisley Offers Taylor Swift Hilarious Birthday Gift: “Where Should I Send Them?”",
+      "outlet": "Holler Country",
       "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT2pMMm1lYldZUWVyUDlJOXA0UzZZR3dTUUx4M21ObHJsRl9MRE9ocXlmd0FzcWotdVBkQXJnMFEwNGxSemxsTTY4VktDMGMydmUyYXNkOW50S1dLOUI2aUlGZFRyVC1LUVBSd29tVE9rN04yRV9xOGFQOExXa3VIZjNqX0tRNERfNy0yRXF4YzdSbi1WZmc3U0psU2xlcWxHOWRMbnpCeFhTNzZwVjI4Vm5EblBlUjQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ2M5RHZsU3JRS2g4YmdnVU1fd0hFY0VxSk9CR016QU1CbDBhOU9NaW1qVzBJcVJqQlFiQTlRMmp4clRaQWtrQzVaQ3JiOEdsbkE3dnI5cnU3aVJrdTlRMlRUR2cySVRhQldMUFprN0dSTmhMdkZ1M1FkY1ctOFNPRHl6cUJiXzI0LVpza212VW45eVp5d3Y2aFZDNWNCd1dZdUV1SG9GeWdkdXhUTTJWOVhLRXF4WnM3Wk1j?oc=5"
+    },
+    {
+      "title": "Randy Newman Turns Viral Taylor Swift Moment Into New Song",
+      "outlet": "superhits106.com",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY1M1MDhiUnNCSGlPdVU5TlpCeWQzdUVfVVpaTG5JY3pINHlXVTFXOTNTWkY2cDBtRXRJOUI2NmdCTGxJRkhZdXhRbUFZZFd4RDlNU1kwai13MlR3NjNvdTNkMDVXd2k0XzJqZzR1UDFKdXhIcG5ZaEhLSEczYllCZ3lBMXpmWmVjUHNTajRqaDdTbXBXY3hHZ2Zqa1pudnU3?oc=5"
+    },
+    {
+      "title": "Taylor Swift shines in Prada at NYC birthday party with Sabrina Carpenter, friends",
+      "outlet": "Kansas City Star",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUVR5cm14THF4N1pkRG4wbUFBajFoUkZGcnNkSldvUktRdDZkaHVLcFNVWVV4dXBaVEY2M19aVDBSM0ZaS3VlZEhFaDF0VTZNNVpMaUhGbEVYVFFpdklYdkRCQVAyMDFqbmpZ0gFrQVVfeXFMT3poUzZvdWNVRC15NExkNUZjTVRhWkdaVTdNeE1UeVh4UFZCd1pvVEFYZHlmUTlhcndYLUJ3cnlzeUVzMGhZczdQRFJZaTFJMXk1VzgtYmFKY2JMVGZidDNzTlpQRVZndUR1cEk?oc=5"
+    },
+    {
+      "title": "Taylor Swift, Bad Bunny, Drake Top Canada’s Most-Searched Songs on Google in 2026",
+      "outlet": "Billboard",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUWdsbHZmU2NVQUtFOTgxR3BuZkdEbldrc1d5VHkxXzdBcHVUWEtaMXRnUkNhUHhTQVQ2SmhXR3V0dGp6UVhxUnpnZWFaRS1WM0FtbkFKNzNMczQzRm1JMEhoU2NlUmxXODJFdXJGRDd2VUUwUm40Y29CdzJQaUt0LUJhOA?oc=5"
+    },
+    {
+      "title": "Travis Kelce “ruins” Taylor Swift's birthday party while the singer hangs out with Sabrina Carpenter and Gigi Hadid",
+      "outlet": "MARCA",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOaC1JSDFZZVRqdEE0SkRHM1VHODl0NnhycXR5OXpKV2dkaEVFTzJQc1dnVFNaZG0zZEkxMlc0c08zTXEyY25ETUJOdnBoeWVtMzItSUwtUFhSVHNfenMxbnhtbmNPYWhhWlVOTzRneW1MVGd0bTVWd2ViWURjaVQ4Q0t4UkNyUmRnamY5NGZ0UjNNNkp2Y21JRUhZOEdNcHVuSGZMNFdxVjc4dzFzeG9lbHNYbS1uRjJHU3Rkb1VOdEVPZmNWcGoteFVwbGdvUU81SlBjNWJ1S3V5NlUycm9YN1dxVU1tTmg2TEZiejFWclUxdEF1Vy1MNmpySkMxeTNKZEZ4REJkYWXSAYgCQVVfeXFMUDZWc1hOSXZMNTM2YzNROVFqZ19oMTN3MkxWckl6ODFHZ1RhWE1LN2VUUTFVaUdlSm9aWjVBS3RsMU1hdWdFeE5GN3BKZkFxWTBsSUJncFVzc0pEc0NzNWYzTi1XLVZHSzJXMm1tUnpoeUVFUHJ4ZGJVY3l3dUsxN2g3VnNkZGdIeUFnMHI5SEJpRG84MUlFVnZSWktJYzNxcjV6Q0lOenNQNElmOVlndzI2UkQxbEdFa3hvRVppV0pGcWR6RmZLQWVlaFRzUV9jc1VvTkdFYk1XRU5DMndyY051dVkzX1JubEpFd1Mtal9YdWFFRW45aWxIRE1nN1F6ZFRSRU16WDlL?oc=5"
+    },
+    {
+      "title": "Is it Coincidence or Conspiracy that Blake Lively was seen with Anna Wintour and not at Taylor Swift’s birthday party?",
+      "outlet": "LaineyGossip",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVHVvbDRjWjVDT1V3SjFDRGRYQ2doSFQ3b2lnNE4yRDl5YkowWkZQd3BJcExMejd3RmlJVmpiREg1Q0x1Sld2Z0pFVDNjSGlMUnhDYTdHbmdsTjIwQktwdUd6WkU1Nm9vbnAxbndEWDFScUNTRnhTcHNDRmNNZXozdnIwUmI4dmNNakgwcGdQNzVseHM1M0M4cnZyQU01SktNS29nMlpGam1hMkcxb0tBRGxfdkstNEVpRlhfWVpzVzZDc2tCd0NzX1lXdVVHVnlYTXc?oc=5"
+    },
+    {
+      "title": "Taylor Swift Reveals Her Holiday Wish & Shares Adorable Childhood Photo in Gratitude-Filled Birthday Message",
+      "outlet": "Parade Magazine",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWUNNWmZnSUFDa1B4RjYxZFRFOGpFVERYMDJIT3VwR015ZHd0WWFRZVBsY2FIQmlNbUtWeVJmVVpyRjQ5ZG93eDF2ZGZvbUpEaUhkMllRZllvaDV4S3puTnN5TkhiWVhLTjdudU1HTVdxejk5bjlxYzBta1QzckFrbHFSVEpZUUg0SExDdGlfQTd5WlRkZFd1WUFZSkEwVUZkbE1mUXprWWROMGZyaERVUVplaEZ4cGc0cDVDREVDbmtXVUlPLS1vZUpB?oc=5"
+    },
+    {
+      "title": "Fans Think Taylor Swift’s Birthday Dress Is an Easter Egg in Response to a Recent Rumor About Her 2027 Plans",
+      "outlet": "Cosmopolitan",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ0F3RTFKOGVUMUpwcFpmLUloQVo1Q0xEMVJHRDlvdXJPNHlpcjhWVVNlMEhEaWQtY1RRZmd2dXVXQVQ1emdxY0NLY21aUjZOMXprWlJMRHlIVENiYTZWR2FxYU14YVpEMzlUcG1UUnFUWUpHV0xHNmpmaGc4UmZaTFVuVzFFTHUtQUZjTlh3Q21SdnFRb2swVk5FYkZFTnRpZ2xNR1ZoakY1TGtQQmEtYUVDTQ?oc=5"
+    },
+    {
+      "title": "Sabrina Carpenter Embraces a Retro Louboutin Silhouette for Taylor Swift’s Birthday",
+      "outlet": "WWD",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE92T2Q1VXZsU3RxeWlKV0p6Qzd6dFhZN2V4SjdkeG96SHR6aHR3X0dOODdJdERXdzJIcUNwV1hSSXFvcllLVVZjbEExQ1VvU0lOYlNVaU5HZ2RTRFVvaXpwS1VHWUNSSnRxdFYyY2thT1lrQnloejc1SmJEM1BpTDZKVk00LW9tdTd4eWpDNWctejN2QThncTNYNXF4NFpHNnpFR21VZ2ZrLW1wTHNV?oc=5"
+    },
+    {
+      "title": "Taylor Swift celebrates 37th birthday with A-list pals at NYC hot spot after skipping husband Travis Kelce’s Chiefs game",
+      "outlet": "Page Six",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMzgyUmRiY3FzZ05ROVlqTUtXcmFTdWxKSW1HTV9TaTZYVGQ4UHhDNTBhZzczRWtCbXdJYUxYY2xRRzJmWG9HOXJETHUyalhfZnVmVHczYjZYWHkzVVpXTEFyWlN4OFpUMy1ndGxTbDVDQTRKZEFxUERqNFU1QnlqZGhHc0trZHRCNWNLR1NvZnpaVlpVeXZvRzc1SmhUWE15ZHhyRm1vVUVtVGJDc3oyampNUnVSUXM?oc=5"
+    },
+    {
+      "title": "Randy Newman Returns to the Stage After 4½ Years, Debuts Taylor Swift Song",
+      "outlet": "105.7 WROR",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLWs3aXVlaVdYU3lEWkt3NVdnWG9GNzVMbmQ2MmVrdUNISVRIUVpmaGEySGdvQVNrX0xsZkdaV2J1WmlLZmRfcWFFRFpPMWxhbFJDWkNzcHZ4LWcxZFNCU2ZrYTY0elU5OEQ4NkVDcGhOSmtNdmpHUGRhdzh2Tm91cWVERzBja0tqS3VXWUUyNlU5WmJQMjJ1YW1naUhCTGt4SklBUzFyR3hhYzA?oc=5"
+    },
+    {
+      "title": "Taylor Swift Celebrates Her 37th Birthday with Her A-List Girl Squad",
+      "outlet": "Extra",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTEE0aVZqclBETXlqQlVqUW05YjFwR295VWlzV0N0UEdaRmp3bEdVMkkyYU5GbTY0aGpZUGIzQk41ckVDbGxQWkdtYUFVM09VZUtLYnV2aUh3ejlQblJnNmpLeVpXNTdmMmR4eHF1TERaeUtrMk1ZRlY5TGRkcDFVU3pOY0tvWElJZndUa3RwUWNNbldzWFdEcnFqUFJQRXZrbVE?oc=5"
     }
   ],
   "bio": {
@@ -2525,22 +2528,22 @@
   },
   "tourNews": [
     {
-      "title": "Video: Taylor Swift Makes Her Brazil Concert Debut in 2012 With Paula Fernandes and a Special “Long Live” Duet",
-      "outlet": "That Eric Alper",
-      "date": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORkgtVV9vX0pITDNTdTdJaXpySkhYLVNLMEF5SlEwNGRmVVFWVUJoT1VsblpMX2hOb0dKVUZIUDNNVjFya21iS1JjVUJWaVQwNWhpWGJBLUJieHU5WjBzckFfeVQ4ZkU2VF82bTU1c0lTRngtTFVtaWF3bldwU0h0ejVGYUk0WVloalFzWEZ1Y254T09fLUl2N1hWOU43Wnh2Z1N1VHBpZGYzYXItM2ptQnBlWGZoNGVNMVV6ZjdJV1l3Ni1PdFowdzc0MTVlNkZuU0djUFBtLVBLeWI5MUp2MU1iNA?oc=5"
+      "title": "Brad Paisley Pokes Fun At His Tour Prank That Went 'Too Far' In Honor Of Taylor Swift's Birthday",
+      "outlet": "American Top 40",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMjBlVFJYd1hUdXVEOVdHdS1DNTNGV3ZtMDZKaUdJaVpYUFpWTzF4anREdHNGd1N1eG5PX1ZFcnFwZWMwYm8zMTVmNUlYVVM4dXpYUGRMb1I5elRndGZMWF9sTzd3TDdrQ1VmUE1ZU1dwVXVvaTZPV1ozUmtoREptcjM3ZVo0WVlRWjhrZlZBV082aEVUT1RNQWQ2enVVNzVVWmR4TjNhZS1RaVo0Qmphcll6VFZLS2lTRU9fdFd4QV9NTEVYWjh6NldHWFJUR1pkRkp1MHZ5Rk9UazA?oc=5"
+    },
+    {
+      "title": "Randy Newman Returns to the Stage After 4½ Years, Debuts Taylor Swift Song",
+      "outlet": "105.7 WROR",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLWs3aXVlaVdYU3lEWkt3NVdnWG9GNzVMbmQ2MmVrdUNISVRIUVpmaGEySGdvQVNrX0xsZkdaV2J1WmlLZmRfcWFFRFpPMWxhbFJDWkNzcHZ4LWcxZFNCU2ZrYTY0elU5OEQ4NkVDcGhOSmtNdmpHUGRhdzh2Tm91cWVERzBja0tqS3VXWUUyNlU5WmJQMjJ1YW1naUhCTGt4SklBUzFyR3hhYzA?oc=5"
     },
     {
       "title": "Taylor Swift Surprises Fans at Randy Newman's Comeback Concert with a New Song Reveal",
       "outlet": "Yahoo",
       "date": "2026-12-11",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUEdHTFZBSVlqR0p3Uk5LazdTYkNyRzlYV1d4WVltaXBwZDlXV3pCTjdQbDExVGRyaDFCVTUzMUhfYzBOSV9EZWNRM09JVm81YzlydE5FVVBSNTBoZEZwNUFMalR1RndSSDVLcTBHM3BrQ1pGWWZha1h5Nzh3dHpuWEtvLTNyRnpEX0NNRGU3U3VHMWtVbHl1RExjOWxKVDlF?oc=5"
-    },
-    {
-      "title": "Taylor Swift's 2028 Rumor 👀 & The Eras Tour Origin Story | Travis + Taylor",
-      "outlet": "Yahoo Sports",
-      "date": "2026-12-03",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU0VjYUJnUDRRRzF6c1ZfMHlmMjZzdEZ6bmZhV0ozdWZYeTFoV2hnbHNIMkx6NDIzZmxOblV3eGtKRmhkZktKTzc1NHVuaGhKYlpsQmJVdVBQTUpTRWdXUy1BdkcxTnNiRXByNHNqUW9OOVh6Z3U1bHNvS3pXd2RBWWpLSTRfMHdnaXlfdQ?oc=5"
     },
     {
       "title": "What Will Taylor Swift Do For an Encore to the Biggest Tour of All Time? That’s a Great Question",
@@ -2555,10 +2558,10 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcl94ZUJhNmxxcjZtTkRmNkdZYms1WTNMY2FZUUx0REVWRTZZUHdsM1ZKOWQ5Zi1rbEhTaWhfWDZ4UkMzLVlqbDVQZktuV3kwZE82WTl5S25EUE81N2lNa1pzUUxsbkkwVWx1VWdfWW1XSmlBeW1lc2ZKdlVoVkplMzVfczEzbG5LUnlJbmJkTlZPTnJFQkRBQmJYa2d0NnBRYld5djJRTUE4UEU?oc=5"
     },
     {
-      "title": "Taylor Swift finally addresses tour rumors amid rampant speculation about 2028 concert lineup",
-      "outlet": "Page Six",
+      "title": "Taylor Swift admits she has ‘no ideas’ for historic Eras Tour follow-up",
+      "outlet": "Yahoo",
       "date": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX1dwLXNJOG5rUldYVXZUeTByb003dmhKaElxdVRHb3FJR093UTdtOWdUWFlFR2hQMndYRXFGNjdWbWo0aEVBZU9ReEJLVl9VNjhHYkVKc2tWR3UwYWUtY0o3dHZwTFQ5bVRqcWRnSmhtbzg4dm9BbnZvbnRLUVVkXzYyejJOenQ3VGt6Z3o4VENDT2FCMVNPRmpCNlFwRUVzV1VzREliLXo1aXhMelVvOTJwZVhkRUdZTkV0dmczcFVIUExQZG1tdkRIZWs1R0hqLXJoMVhn?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd21nZ1ZkTEZMclpQSzNHdmpmWHdIMFRHUGo0NFJGMzZuNmVjU2ZYMGFlYWxERmRGZE9WcUszZTJ5d2NhaV8xU05JX0JSZFg0Z3NObDQxOTZ0eE1VZ0hFQUV2S2tCSVJqV0FJcEZ5YmZ5TG53NzYtUkt6Y3h6dnRocnJOUG03RnRIVl9TVC1aSlVDZmVINjloOEprZE9Oc0dSVW5n?oc=5"
     }
   ],
   "timeline": [
