@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T05:07:28.340Z",
+  "generated": "2026-12-20T12:24:32.244Z",
   "artist": {
     "name": "Taylor Swift",
     "full": "Taylor Alison Swift",
@@ -436,7 +436,7 @@
       },
       "releases": [
         "deezer-874936972",
-        "deezer-72093192",
+        "deezer-321177137",
         "itunes-1440932737",
         "itunes-1860454442",
         "itunes-1445940437"
@@ -996,8 +996,6 @@
       "copyright": "℗ 2022 Taylor Swift",
       "genre": "Pop",
       "via": "apple",
-      "recordType": "ep",
-      "deezerUrl": "https://www.deezer.com/album/289970772",
       "kind": "EP",
       "year": "2022"
     },
@@ -2072,16 +2070,15 @@
       "year": "2008"
     },
     {
-      "id": "deezer-72093192",
+      "id": "deezer-321177137",
       "title": "Taylor Swift",
       "date": "2008-03-18",
       "trackCount": null,
-      "art": "https://cdn-images.dzcdn.net/images/cover/e9dd628cc4dd15850a13b4151cce9075/1000x1000-000000-80-0-0.jpg",
-      "artSmall": "https://cdn-images.dzcdn.net/images/cover/e9dd628cc4dd15850a13b4151cce9075/500x500-000000-80-0-0.jpg",
-      "url": "https://www.deezer.com/album/72093192",
+      "art": "https://cdn-images.dzcdn.net/images/cover/c348f0674950983e45a3baab3c027b62/1000x1000-000000-80-0-0.jpg",
+      "artSmall": "https://cdn-images.dzcdn.net/images/cover/c348f0674950983e45a3baab3c027b62/500x500-000000-80-0-0.jpg",
+      "url": "https://www.deezer.com/album/321177137",
       "recordType": "album",
       "via": "deezer",
-      "deezerUrl": "https://www.deezer.com/album/321177137",
       "kind": "Single",
       "year": "2008"
     },
@@ -2361,10 +2358,52 @@
   ],
   "news": [
     {
-      "title": "Taylor Swift’s Former ‘1989’-Era Mansion Quietly Just Sold for Nearly Double What She Got",
-      "outlet": "Heavy.com",
+      "title": "Spider-Man’s new dawn, Taylor Swift’s new era and Stranger Things’ big goodbye: Pop-culture’s biggest moments of 2026",
+      "outlet": "News24",
       "date": "2026-12-20",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbEpocGN3cmY3RWV5R3RQcFB2dUctVjJMMnFzd0xMSDE2T3k1THZTdHJKMjdNd01RaktaakpYUWMwMWIydjRBSFIzOXJzLWxVb2diRlNqNTJkR0tqR3pQOFVjX1F4TjVIVDFHcWpwWUczV3VHZk5YcmNGS2VWLVNvNGNwcXVYTlJ1OHJIU1dwZkN0UQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQY19NekVBVXkxU1IybU9QbnczQW16VU5FanA5aXZCYmlKcThqRnNJOXpmT0lqMkZBU21hS09XZGp5anJ2NGtXZkl4UDJkZHRzeTl4NjhYcktfbzA0QjZSY3dUUVJxbnJhanRRTFBmMFlZeTJXWXJCZDg1dXR6cThaOWdXQWE5NmhUQUgyYnZ6ekwya0tHRGNXQVBqU0hTQU1zNUdpVlY4ekFwN0N3WkR6aW1BQS1fTHZUTmRnanBlLXRQajFibEk4RFgtblc3Y2Y0RTdSNEJPWjV1akxrOWZWUkRZMl9qMmp1SUZXNk5OSHVreVFjYmxxN2J1UXhkbnJmMmc?oc=5"
+    },
+    {
+      "title": "Taylor Swift’s Favorite Haircare Brand Just Dropped a $24 Mini Set That’s Begging to Go in a Stocking",
+      "outlet": "Us Weekly",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOTZZSlFSTHFnQy1MTFdWS2l1UzAyczRrLTMzSXpyblFaX2UzTE1ocHVYdjZIV1ZTUkpvOFlrSWl1ZU9IN2NiOWc1WHVOV2N6T21JTzVoM1dHaVkwTjE1SW1nQjRDNUxFWjNxc3MwSjY2d0Q0dzBudzFvRHFocUdOb3RxeEsyZDBvME1tNWE2YjNtc0psa2c?oc=5"
+    },
+    {
+      "title": "Taylor Swift reportedly reveals 'baby plan' to close pals in surprising confession",
+      "outlet": "Geo News",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNenJwcTdqRkJwbmp4Q1Etdm5tOEtiMjdpRWVvNGFNLXltWl9PWms4ZVJKcTFXbnMtRGc1VWlmMEg3ZF9uaS1vUGxqc04yeTNHWUw5cTVVTm5EbVA2WWNPbEdsTGwwSnktSEVubWtwc1FZWjdZWVpJV0hueEQ4dHA5b2hZWmx1bTc1bU0wLTl1NXBubFVGSmNETklpbm0xSjNpUkFuQUZaSGNsbUEyZVJjak9Naw?oc=5"
+    },
+    {
+      "title": "'I've never seen a musician work harder for an Oscar': Criticism mounts for Taylor Swift amidst awards push",
+      "outlet": "thecomeback.com",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVkRSdjZpdkZQNmRBRVBwUWh0a25KeGVFYmZxS2k2bzd4MTVTQkZxR1NBQ0lMbjdYZEZEVi1kdnliN3RSdm5xN0g2LVJKUW4tNURLOXdiQmRtTEZsNFBMWkZrNUEzTFNMdk1seVhCYlBRdmhseXhFMXVsNmpwbkhnbGNUYzRuNzBfcHIyal9DVUJ2czdlRFZWSi1KcElXMzE0M2p5SjhPVko1eThYMmhYaWdJOTZ2TnNwT2lEVHY2OXBWanpSOHBrY0RBMFo4M2dfeGlEajFtUklNS0Jk?oc=5"
+    },
+    {
+      "title": "Travis Kelce misses Taylor Swift birthday bash: Real reason laid bare",
+      "outlet": "Geo News",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVHJLb1B6bDRZUmpjMXRiZmFEcFNtY3FZQWFEbGtXZ29OSU9vSU1ndEV5ZE85S09GYkdocEdoZ0xYY1U3UGNiVEFCX2VuajZlT19jdzBOX2YxUkFIcWFMckNRTHBWcmFGT05nUHd6ei0tMjlDcUR1T3lUOHZLc0xOVGlhR1BMZFVuMWFiSUZfUEUyWGNKdGxKelp1VEZZSml3UG1r?oc=5"
+    },
+    {
+      "title": "Mandy Moore reflects on being part of Taylor Swift's mammoth Eras Tour",
+      "outlet": "Music-News.com",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOODdkaVZEQngtdVFuTXZWaHRvZjJLdG1DdG1NSUdYR1FlcEgyVXd2NFhUaVpUWVlhbDdzRUNYc3BNN01JQTAwU3JmNlpkdDlWeTFJVWdYZmxQTVoweXQwUlhVVHJWdEZaWUFsN3Zab014ZUJvME5vN3F0djhzT3lpRS05c05EVGlydmtQbFFxOTZyN3AxemNpR1VTR0gtUjBleEFlNXNMSFNqcFh1VFRDZkxB?oc=5"
+    },
+    {
+      "title": "Watch TMZ explores speculation over Taylor Swift's dress color and baby rumors - TMZ",
+      "outlet": "FOX One",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS3NKVU5uVHQ0WHo0d3N3NmsyTTN0Tk5welRMbUNqSTFKRnRoTFBQMlpDaWx0WjdEZF9FRTNlc0Z0cjNsQlQ5M3RBUTBxYktTeUk3ajVnRlVkNjBUaHVLUW9ndW5rUTJqX0E2S3loYUFVM1FzeDM4MG1ZbFN5cnlqWElTakl5S2ttdUFTSXpRSkVCNk9KX1d5Ym1EY1ZjQ2JlcXA3WGI5OXAtZzdMX3BvT280QmNEMDMzbGg0Qm9aU3hWUQ?oc=5"
+    },
+    {
+      "title": "Taylor Swift’s Former ‘1989’-Era Mansion Quietly Just Sold for Nearly Double What She Got",
+      "outlet": "Yahoo",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUWo3TVdoSFI0X25ONFl1c1JKYzdfN2wwS2JZdmxsbGc1UmlWV2hSV0VVU0ZZTFRpc1dCN2Y1TXRXR3BZbXo3NmM1YTJ0THlrR285MlVMZ0t2clVnV0ZUdXg3V29QWXZKQm5qRnpialYtZHk0VGVwZ3BwUGdlUWs1RHZQbjk0SVpSRHBtZEQ1OG9FejNseWRpdzA2YlprUDQ?oc=5"
     },
     {
       "title": "10 Best Taylor Swift Songs About Heartbreak, From Devastating Goodbyes to Bittersweet Memories",
@@ -2373,52 +2412,34 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ2lHSUkwVjNLRm9ad09LQXFLNHNfSnNqcGxWU1dFdXFlSWxPTG56Qmg1UnFDU3dEU3NBMHdCbXNhaHZ1UkJEa0lLY1l5Rk5qam1qdDRBeTNKUl83RzdMaXlPYnFaV2NMR1JiTVBTaXJraTZ1UUQyWElpN0wwYnlWZHZn?oc=5"
     },
     {
-      "title": "Travis Kelce, Taylor Swift Step Out Together After ‘Pregnancy’ Comment",
+      "title": "\"Expect It To Be Announced in January\" : Taylor Swift and Travis Kelce Baby Rumors Take New Turn As Insider Predicts January Reveal",
+      "outlet": "NDTV Sports",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMWdGbVdtTUJyT1FFOHY2R2pBNEE1MmVZWEt2QlFwZmNpTzNvQU9UbUJiUmhxLUN6bkhDWEZUWmFkZnZ6WUhZRkViLXhfT3k2SWp6QjVwOGRYQUxULVF5UTdFeDNDU3JUaGRoNlBhaWJOQjFsTFk2c2F0cTZXVDA4X3h2WVlKUUptT3oxTWxueGJYUzhEcGpXalg1SGFxUWhYem00RU1FdVN3ZzFBWGRIdEV2NUFZamdyX1hDR01jMnI2RVNYTVZPN2xnUlVyOGcxVjZVdnI2X3U3UXQwVkNKSW5qRlh0a3R1QXVpVm1hV2NRNEZRSHBHU2JiMA?oc=5"
+    },
+    {
+      "title": "‘I’ve never seen a musician work harder for an Oscar’: Criticism mounts for Taylor Swift amidst awards push",
       "outlet": "Yahoo",
       "date": "2026-12-20",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQlEwLVpGRVlybzVmN0VIYzBObTFPSWxQM2tGRlp3cHAtcVZXaHRsaEZ4b0VrMmdld0haaHQzNTd5MHRrUEI0Z214dm1WWDVNQjIzSTlZcnN1Nkg1T2R3d19PWDlycW11d2tmSVNMc2VROEJ6d0pvMlpqTWxlbmppN3hyQlRLaW5tdm9wNUN4MWxEdVVrWktJZzlNQ2JQRWFNbGc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSTdyTnItZE9wcWt6ME9pYmcycW5tMXRiT1ZXbXVsYi0xZ1NJN21PcHlyclZSejB5cmVYa3lHbmJSeC1YQWsySzhKUUhFdEt0VlM0cG45Tmhicm9ralBGWWhpYm5IRjJXSHZLdnpublBDYXVBbWFQLV9Ebmd0LU4zSnFqdU5Ra25VVHdPbkNUTVFrdW1uVmhwT0pMQQ?oc=5"
     },
     {
-      "title": "Randy Newman draws similarities between Taylor Swift, Paul McCartney",
-      "outlet": "Geo News",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yakk1MjR1djBWS0VYUnlwOWI5NHpPR1FGblRabUJPeEptTjJxMS03TWt5Q3I3SEU2V1hyMzkxTXlfekxhUU82SF9BSVBxdkFBbjlWT2tWYUk?oc=5"
-    },
-    {
-      "title": "Hurry! Taylor Swift’s Exact Chunky Mary Janes Are Secretly on Sale — And Under $110",
-      "outlet": "Yahoo",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNFZnMnQ5ZXJuX2dYemR2UW82aURaSEo3VEl5MWdDbWhFOUNJTnRxUFdaM1A4dk9sNmEwMmNSb0ZvdWJ2OXpwbVoydjBjUFVjRjBya3RHczBWMXFZWUoydDNzSXFaQXptcko0T1phZmYxYWNYbXExOG1nbWpHYVZBYW9KSlBhTzB6TWdRN2tOVnptci1GcGlaWVlR?oc=5"
-    },
-    {
-      "title": "'It's fortunate that someone that popular is that good': Randy Newman heaps praise on Taylor Swift",
-      "outlet": "thecomeback.com",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWExsaUJkWHpOTll3NzdsSFBHOFZtWDB6cUhlMGlSUkt3VzI3SUJDdWx0aGFrNVBFU0hGb19UTU1EemNxd2Fua0RvUHlxcDJfV3RqVXBOaS1oa0dyRlhIZnk2MXdJNHltdFRSeWlibk15VU5ienhCUGtUcGY2ZnlLX1UyQVFDV2lJa09sWm82eURHZnhyNDRmZzdvdHBHQmt6VlpKTDY0cUNtU3N0eXhDdWdZWmViSXVQUnNuZGIxOVZLZnRBa1JKRExjeEFIQzg?oc=5"
-    },
-    {
-      "title": "Glenn Close, 79, and Taylor Swift, 37, Sold Me on the Comfy Platform Shoes That Look Just as Polished as Heels",
+      "title": "Glenn Close, Taylor Swift, and More Stars Inspired Us to Try New Ways to Wear Our Favorite Winter Wardrobe Staples",
       "outlet": "People.com",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLTkyR2VpckZWcG9rQ1lFWG9xcU44NlZ6bzhUTm1DdHk5UVdDTndrWnBWbWhPeEIwZlNJc1hhNlZIVVR6b2RMVkQxMnRsZzdEbFVvRnRfbm9pd3JCZV9NSXNQUWlaMmRlVlh0ckt6VG9zTGRwZ2g3dEhEWXRLUmxyYTBIWnNJaThydDhUa0RhaHh5QQ?oc=5"
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UZU9rNjRYWGdRSTBWdmFVbHZSaHI0d29jcVdUT1JBQWtEUmZGVGxXSFlzSk81aEJFN2RNNXh5NEE2TzhXR1JSRTBLbXNTRVZXSEtWalZHLWxaTDdSRThfSGRMZmZzRXNyMXJ0TllWSzBkVHgt?oc=5"
     },
     {
-      "title": "The 10 best songs of 2026 included hits and hidden gems",
-      "outlet": "USA Today",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcFBRY2VHOThCRGhjalRhRUpDSWtWaFZ3ckVVTTVXbDBsMEpYZ05acEdrRjFEcVktSzhtcVNSSWI1UkYxSGY3MU84NTBZUmhCb0FscHZJU29zQ3ZQajdDQ3ZOYlExN09uOEdndFVBWnFVZkt6UHp0d2xPTFRsOGFNUWtRSUh0OGFlZ0R3R0dEWnRYdm1MeWViRld5ODcxVF9NWVFDYkZCQjdnQUJVcV80dE93QWVuajhNb1ZLenVnZFY?oc=5"
+      "title": "Detroit Clutch fans vibe with Taylor Swift, go wild over 2nd win in a row",
+      "outlet": "Detroit Free Press",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQlBPMmFsZGNCeWMydU4wa3I4MExvUXp6WGhJcW1lSXJaVkJJZUsxcHdDdUJYMW5FSEo2RnlxYXNfLXNLOGVOM192S0VlZFJWVlBuYXRXUlZOMDRBYUNPbDdMa2FDSG11cWticS01UGREczJSTG1hVWp2Qjhwb3R6NUtlb055NUhJcEJtN3ZldF9acjl6eVdLOWJVazM5WVpfQzBiTjl4Yl9oUGdUR211WnNKUlJCd1NBa0YyUEtYaDFaRmc3cmZVdHZMZTF2MkptTFJIUWZ6OA?oc=5"
     },
     {
-      "title": "Taylor Swift Reportedly Has One Strict Rule For Travis Kelce As Pregnancy Rumors Continue To Grow",
-      "outlet": "NDTV Sports",
+      "title": "Randy Newman reveals why he warned Taylor Swift about new song",
+      "outlet": "Yahoo Lifestyle Canada",
       "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRnNkamtfYU9DMFJVOVFfSHNTME5oZUJUMDM0ODJDQVpVdUlkQm5yRi1ZUDVtaTdtdllKX0FsNWY4cGFWaWRDTFY0OVA2ZHB4dTFWXzNLbndSeF9OWEl3TkJUNXFCZGZhWHhxY2ZtT1F3Yk84My11UDBvZElNTzlHMUx6dkNRbk9KVTkxZ3ppaHVaT3dabS1IZVBfV3Q2SmpxZzJEQ3l2VW9mVlpqY1dibEhaNk9IMHVJUHkzWmxhdk1CN05sVzJFNklWYUhWb05lRTZv?oc=5"
-    },
-    {
-      "title": "Taylor Swift Has Been Wearing Lots Of Bows, And I’m Wondering What They Mean. Swifties Have Theories",
-      "outlet": "Cinemablend",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWJsT0xiazVmRWxWemZWcWhkcWxxYkhna0hmai1qcnY0TzNSemZWQ196SGxsdzQyOWcwdnY5SnZSaUxzSE5JSDFZSXJhaU14MnFJRXh6bjRVQ1dGRkdkS3RmVlV1NXpxOWg1cThNZWp6VHRaSjNaSlYwUzhrcDUxU25xd1FYUDlGN3RCVlRVSDVrVXRLOVNKdEIzVzc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sYUphMi1VLVBnSDRZQ3BkaTZieWJ2a3dIOEliZVI3UnRPMUFXbGsyd2xpRXhqTjNMVkxWMVJOcGxBTTlsQml3VEY3RThNRVRMQkdXQ3F4S3VhdVdaM0tNQ0MxeVZ1REREbHNwWmlpU1ZVb1lYR0tWdXNRSU00UQ?oc=5"
     },
     {
       "title": "Taylor Swift’s choreographer makes surprising confession about Eras Tour",
@@ -2427,16 +2448,34 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQnlyOEhJWmRVc09LRTE4M3ZoRXNDQ0Y5d3N6VGc2cUxEcUp6NnR0eTF0Q2paRENucVY1ekNCd3JhV1ZFUVFXNVN5MzJLZ0JPajVjdnNiTTZPWEJvSUNYTk5BOTBWcDVpUC0xcFBsQXdTZ2hxQ1VnVk1RN2psQTVOTVBpRnQ3QVA4MnBoZy1VQ3dJUm9PM0JoaGlVeHRxREdvaG83YzlmQkJHdEg3OHlvdS1ZMNIBrwFBVV95cUxNUDhxeEJFWEpqZkZLV3cwaHNlbVlOR3Q4S2hYeVc2cmg2SEhTOHpyLUVjT3kwNGpkZXpBaDlnRTVnUTBfUUViMi1BV0MzbE1yU182TUtqaS1lZVNWc3o0V0kwSHpVb00xa010QXMzNERyQ3dEbV9RRUFUYk9VSVJOVXNkTl9IeHp3dGk2bFBkSE9oQVBUUWF2ZUtkVUdIemVoU1lzLVBHQjFwOFdOTnhj?oc=5"
     },
     {
-      "title": "“Welcome to Beverly Hills”: Taylor Swift’s former Beverly Crest home finds buyer",
-      "outlet": "The Real Deal",
+      "title": "Taylor Swift Reportedly Has One Strict Rule For Travis Kelce As Pregnancy Rumors Continue To Grow",
+      "outlet": "NDTV Sports",
       "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU1R0SGplbGZwRlVBT2FicTdITU9vX2E0YnVKeThYbEpiRTZ4cEg3SGtRMEdHNkUxVlgtXzhEVGdMR2FVY0pBYWlWM1Z2R01BQ1VDMC0zRmg3dVh3LVE0TWVMUnZrOTVYY0RiMzBQSUp1aGhuNWZ0SVB0TkJReUwyWHZSRDdYYU5mdzQ0ZHJTaw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRnNkamtfYU9DMFJVOVFfSHNTME5oZUJUMDM0ODJDQVpVdUlkQm5yRi1ZUDVtaTdtdllKX0FsNWY4cGFWaWRDTFY0OVA2ZHB4dTFWXzNLbndSeF9OWEl3TkJUNXFCZGZhWHhxY2ZtT1F3Yk84My11UDBvZElNTzlHMUx6dkNRbk9KVTkxZ3ppaHVaT3dabS1IZVBfV3Q2SmpxZzJEQ3l2VW9mVlpqY1dibEhaNk9IMHVJUHkzWmxhdk1CN05sVzJFNklWYUhWb05lRTZv?oc=5"
+    },
+    {
+      "title": "'She's absolutely pregnant and expect it to be announced in January': Rob Shuter cites two sources on Taylor Swift, Travis Kelce pregnancy",
+      "outlet": "thecomeback.com",
+      "date": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcG16dFp0d2t1WG81Z1F3TUs1MHJQMUlfd0pHeVRnR25nTlA0aGNqTHg1Z045SjNVeGJGX2hpeHFEcTRhOVoxTkttRWpLcEppRHlSLVZvd0NncHFjUXItb3BPZFlUa0M2MDRMd3B1LUdtdEp2ZDh0Zi1ncXpsWVZ6QUs0WmpncEVxbkVLM1BmVVFjS2JWX3Y3RUtranZjOWZ6dUhZYVoxNzctYlZad2lLRVM1cGxsZmRRcnBxdWJEN2FpSjJFZm1KSG1ET0NMRlpmZ1J0ZW5aX2ZCdVB1a1FBVXR0a0Q0RlAzUXhoN2dfLUN0TFF1ZzYyLWhZYnQ?oc=5"
     },
     {
       "title": "Las Vegas showgirl sues Taylor Swift for second time – KLAS",
       "outlet": "KLAS 8 News Now",
       "date": "2026-12-19",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ0dHTlExd0pybExVVzM3bjVJZUEyY1lULWZSbG00NGdiV0dkN3Vrd2tQVVRtUXVFLVotdjNvTEd5cklXbVFHV3ppOGdySHZack9keGF3MHJiWkZUOVNuajQxNDJ3V3FON3pzWDhNdjJPbW9rd0F2MmJ2YzRRLXlKN21TUUljeDd4RHFoTk1ablJRSFVaWWNjZQ?oc=5"
+    },
+    {
+      "title": "Taylor Swift's reported baby policy revealed by Travis Kelce?",
+      "outlet": "Geo News",
+      "date": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMGRNZWNKZ1BTZUlkNTRXVHpDWUVtQ1E3QjEzRUNXZ05naFIyU0ZRaGc1UVlkR0lSQW8xWUtQeXIwVzBTaVJ2cjVVQmJ1OC1KNXhrWThxcjVjMWg1V2szd2RNNGNmZW83SVcxRGoxZnpvWWZHOFV3a2t4LTdncVRkbHZTSjZjV29kYmRHY3RLYm5tWWtJWHc?oc=5"
+    },
+    {
+      "title": "“Welcome to Beverly Hills”: Taylor Swift’s former Beverly Crest home finds buyer",
+      "outlet": "The Real Deal",
+      "date": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU1R0SGplbGZwRlVBT2FicTdITU9vX2E0YnVKeThYbEpiRTZ4cEg3SGtRMEdHNkUxVlgtXzhEVGdMR2FVY0pBYWlWM1Z2R01BQ1VDMC0zRmg3dVh3LVE0TWVMUnZrOTVYY0RiMzBQSUp1aGhuNWZ0SVB0TkJReUwyWHZSRDdYYU5mdzQ0ZHJTaw?oc=5"
     },
     {
       "title": "Randy Newman Honors Taylor Swift’s Songwriting With ‘Take Me Back (My Night of Glory)’",
@@ -2451,58 +2490,16 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTTN0WFFmdFMwQWVGZnFNQXF0dkJQeGo5dWE4RHJMbGhfNTFzbVRZMWN0N2lWekFnVEdIOGVyWDFGWWNiU1lMMDRZVDdVSUpyVGRsUF9FY3lRQUw3Y3I1bjFUS1pVWFk5YllXSWpxWVJCQ2dsWllmMkZFbmFUd2JhOXJrRkVCbDdCN3ljdjl4SmkzNnlSWmVrdDlpRnVPUnZDNXE5S0YzbXNjYTNJUENHcml1NUlyUjF4czdIMmFITVZzZTdZcDBuQ3YxY1YzTVNpRlpVWk5ISGx3dXh1T2tmOQ?oc=5"
     },
     {
-      "title": "Taylor Swift's reported baby policy revealed by Travis Kelce?",
-      "outlet": "Geo News",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMGRNZWNKZ1BTZUlkNTRXVHpDWUVtQ1E3QjEzRUNXZ05naFIyU0ZRaGc1UVlkR0lSQW8xWUtQeXIwVzBTaVJ2cjVVQmJ1OC1KNXhrWThxcjVjMWg1V2szd2RNNGNmZW83SVcxRGoxZnpvWWZHOFV3a2t4LTdncVRkbHZTSjZjV29kYmRHY3RLYm5tWWtJWHc?oc=5"
-    },
-    {
       "title": "Taylor Swift Oscar Campaign Strikes a Bullseye with Post Buttering Up Veteran Songwriter Who Can Be Instrumental in Getting Award",
       "outlet": "Showbiz411",
       "date": "2026-12-19",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaEhDcUN4VlY0UlRfdDRRWExXWEZsbEVyeGlrZlNKQnRza2hJXzhmOFNmUWhCOTFqV203bEUxbmFUcEJPUkttWER0TjlOVGp1akRLQXNSN2R4NFVrTUp1RGVmMnc1UmdBeGlrQUVHVFVGTzFER2JvTktvNDR0ckg2N204c2lLWjdHNHhVRjYyU215dE1yUERGU1VQMWh3X3JkUHRzMTQtQllVak8tbGNNVFM1SnJSa1ZQSWNpUGgzbVBsYXA1RktGRTBTQ0N2dUpHY0VGU09SbTE1T1VaZ085QldGdUZNLTV2eFRlVGZtMVpNS3lfVFNpNnVTbw?oc=5"
     },
     {
-      "title": "In Canada: Taylor Swift, Bad Bunny, Drake Top Canada’s Most-Searched Songs on Google in 2026",
-      "outlet": "Billboard",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdm5LTy1oR3YxT0lHY2c5c25DTENWZzJGTTFBN3dCTDVKZzZWSWw2clZrOUxJSl9aQ1l4Z0l4SlhlOGdSMTJZMGtXZS11Zy1yYjg1VGMtTGxuUHl2a0VsOFhLUVpoeWxoY3dxdGRRSDh2MTRnampERl8wbFdta1Fpcnc1WEhtUUZv?oc=5"
-    },
-    {
-      "title": "'She's absolutely pregnant and expect it to be announced in January': Rob Shuter cites two sources on Taylor Swift, Travis Kelce pregnancy",
-      "outlet": "thecomeback.com",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcG16dFp0d2t1WG81Z1F3TUs1MHJQMUlfd0pHeVRnR25nTlA0aGNqTHg1Z045SjNVeGJGX2hpeHFEcTRhOVoxTkttRWpLcEppRHlSLVZvd0NncHFjUXItb3BPZFlUa0M2MDRMd3B1LUdtdEp2ZDh0Zi1ncXpsWVZ6QUs0WmpncEVxbkVLM1BmVVFjS2JWX3Y3RUtranZjOWZ6dUhZYVoxNzctYlZad2lLRVM1cGxsZmRRcnBxdWJEN2FpSjJFZm1KSG1ET0NMRlpmZ1J0ZW5aX2ZCdVB1a1FBVXR0a0Q0RlAzUXhoN2dfLUN0TFF1ZzYyLWhZYnQ?oc=5"
-    },
-    {
       "title": "Taylor Swift steals the show before Chiefs game amid swirling pregnancy rumors",
       "outlet": "MARCA",
       "date": "2026-12-19",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZHJaTGZrX25nMXM2eVlsOGVqWmFEbDlmVF9sNVFpWGVKdTdhN0FPRGZadWtFcVRUZzkzQWs4UEgtSXRMZnJqclEzMno4SXBQWFk3eFpUcGl3Wl8tNUM2NUFUVEgxWTZyeEwzbTVEZWUyeWhVVmpaa2NjNHZqd29Mc3ZEWGNLUWtkdkdlSGZqaUszbHJ4RGtHVkVzTWdmTUQtcThOc2pPYTR1TEc3cXlQdHlPOFZxNGNLMk1MNG1GZDRYbE1JNXlNTEQzZ1pMTHVJaVdHTVBWUmRjUdIB2gFBVV95cUxNV3lvZVBPV2V4VDFtOTBKenVoc01MMjhkVUxxWGM0UDMtWDFxdEZpaWQyTjVkaXpmeTM5N0RLLTJoeVVQQzJRYVRDSVJyZHhnaTlzMDd3TjdKMF93bVp1UURMblFJLUpNTVlUWFdLUWJUU3IwS0ZkTk0tYWROVTF0aDRmU0ZJcUpGQkVmcm94Z1VGSGxwcDNZMVBnX2pXYXFtUWw4NDVpWExOcDVuNDVvcm5hYjhHdWFRYUs1aFBvWVRZWDBKTV9HYUdSbUJxNEpiVnhnQlRmTTNwZw?oc=5"
-    },
-    {
-      "title": "All Eyes on Taylor Swift Ahead of Patriots-Chiefs Game Amid Pregnancy Rumors",
-      "outlet": "Heavy.com",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb0hoSEJkQzRsek8xU1BXZV94bU5VMkhndGR0UUpuOE9yOGduNUpVWEZBNjA4WUYzaWtyZUNfemJUZHdoamp1WXJpT3FqbHZoWktmaWpzdldWSWNJd0M1eXVmYVpSNVI2dXVSYWtHZ2xGQjg1TU1TQy00V2pkbUVEYjJZR2VrSC1VUl9FZm9mUGNxc3RucFBRdnpR?oc=5"
-    },
-    {
-      "title": "Taylor Swift and Travis Kelce Baby Rumors Take a Wild Turn as Insider Floats Controversial Theory",
-      "outlet": "Heavy.com",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX2phNUR6bTdoZ1AxaU45bVlYTHlJTHZCRFpRbkRUcGg2ZmJVZHpDc1AzNDRQOEJmYnJkcVhPbTlGcnZucFhRYS01bVlrbmlNOHBsR1g5dTY5UnNIZEdVdmpVYktfYXBPdWQtQTAtMGY4OHAyWVFOWGxIcnhET052c1JyYlBUUlBEcVhEelZmeUpqUHFJQ1NHcA?oc=5"
-    },
-    {
-      "title": "Taylor Swift Vanity Fair Writer Reveals She Fled Home Amid ‘Nightmare’ Harassment",
-      "outlet": "TMZ",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYk05QklxRFp2TURfOTRTcWlMQlRqRzQzYkhXRmxuTlpXRktrOHltVU9qWW1HZ2NMRTc5WEFTZC1paG55cUs2WV9ydHJxLUxYcVF6VkFUYUJQZC1HcndZaWdnLTh2TVFnQU5MdHo5Zk5RQzhYY2FONTZJZW5NQ0s2R053WmV6eHM3RWVSRi1RMHhBUTFvN2l5WWRRTQ?oc=5"
-    },
-    {
-      "title": "Chiefs’ Travis Kelce and Taylor Swift spotted out in Kansas City on Friday night",
-      "outlet": "Kansas City Star",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRDB1ejJJQTNFT1FQMVhXXzZUeERhS0F2U0hpREdLMXJYUU9HWDNXWE4tVXJLVXdUNmF0dXpFbkhnRE5mVkxfQTVFWDktREZhaFp1SFVjU0dDRlkzR2pOZHItcUltbEtUSHZUZDhJNEZ4SDdjVFV1eGxKcXVrV2szZU5hV1BBX2p6cGlsZ0ZJS19kZ9IBkgFBVV95cUxNT1pTRTVMUU5jcm12OGxKVm1qY1lrSHpwVHBtVDB4a2VnbHFiNnZpbkplOTZuWTF1VlBsaHJsbjdzOG5jTUloTnJsWWxLNU5kcjExbG9OelRCbVVOREhVMG1KbnRTZ29vUXhNNGlMVXpINDF4SU5QR3kxckFwbGxTX1lsYjYwckdHZm5hNXlEWVVfUQ?oc=5"
     }
   ],
   "bio": {
@@ -2528,6 +2525,24 @@
   },
   "tourNews": [
     {
+      "title": "Taylor Swift Before and After: The Fitness Routine, Tour Training and Body-Image Lessons Behind Her Changing Lifestyle",
+      "outlet": "NTNU",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPZy0zdkIwX2g0emJxVTFBc2JLcHNZWWlTeVRJTC1rNGM5b29tNnZjQmkyZGlwNnFmdG1JRF9vdmRTTWlHWk1RT0h6N25qZVkxWkltem1vVW5pVWFOZzZmZXJYd2J6RW9EQ2Y4ZnoxbFF6YktaZFdzYkRKNVU1TnNFY2YzT0sycU1BZnlvNjJnTHB6YkRvZ2hRMzNfTHctaU9FcEZBTnVuQzllNVN5RTdLMXkzVW41cXhhLW9OcmstdTYzOFJDUUxfRjhsZDFVa0IwZkN2SjZQX2RWbS1jUFNoR0t1b3AtMUY2QU5KUUptdEdva29vWUpXWGowd0FNVGRJelN3dngtWkRyYVo2cDdWbjI1NVBZcHpZUkljZzl6R2RHR2YxeDZaVU5lLVZBZ19QQUJfTzZlTmFyQQ?oc=5"
+    },
+    {
+      "title": "Taylor Swift Weight Loss and Fitness: How Marathon-Level Tour Training and Strength Work Support Her Stage Performances",
+      "outlet": "NTNU",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPUUZWU1dabnVlTlozbURuM2s4YV9lZ3RHejY0bUZBX0k2WnZkc1lKV1JYdDlzZlFxUV8tWVlSa0xyb0J0REhwaVNJSWtMWXFRdXZHcFVCWk9VMmpsREFyNjctUFpXLUEtOUc0SkJCc1ZkaWp4SmxaZWtRWTlGQ3RjZmR1bV96WmhaOFo4aXlGRUtlSEFpbzZtZllsNG9nUVd2S0ZabFp1TTdxYl91aVczOUFyNjBGM05Ocmk0X1d1NWhvaEJQZnNGV2lHLV9GX2NBMEU0cnR1am5NUWw4S1E3WS1DRUxlZWx6NTdTcVg4RHZWVFJzdDZqOEpPVWNwSGo1eXBzYzlpWU5XMXNqcVpjZUxfdWFpd1VRNGZTdGdwNkJYUmdCdEE0ZkhMMEgxdjhGUTRDaDU4NkJxbFdK?oc=5"
+    },
+    {
+      "title": "Mandy Moore reflects on being part of Taylor Swift's mammoth Eras Tour",
+      "outlet": "Music-News.com",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOODdkaVZEQngtdVFuTXZWaHRvZjJLdG1DdG1NSUdYR1FlcEgyVXd2NFhUaVpUWVlhbDdzRUNYc3BNN01JQTAwU3JmNlpkdDlWeTFJVWdYZmxQTVoweXQwUlhVVHJWdEZaWUFsN3Zab014ZUJvME5vN3F0djhzT3lpRS05c05EVGlydmtQbFFxOTZyN3AxemNpR1VTR0gtUjBleEFlNXNMSFNqcFh1VFRDZkxB?oc=5"
+    },
+    {
       "title": "Taylor Swift’s choreographer makes surprising confession about Eras Tour",
       "outlet": "The News International",
       "date": "2026-12-19",
@@ -2540,28 +2555,10 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTEtmd3JZVkdCWFplRmg0WWwwbkFMeFZyRHc1Zk5mWUtfcWI1YjQwYVE5MlVRVl90cldQdWVwR0d5WXVwM3htREdiWUlJTmNVWlhUZU5oNjdkcGRzWjlHQUVJd2RFZVVDcWxjUG9yczI4WVVLVXBoUnZ0ejk2emt2SXVIZXpDbjFzcmFtZ3lhN1NXOGNheVdvT3QzWm1zNHM5U0MzMDVYejYxRkFybHlFQjlXOA?oc=5"
     },
     {
-      "title": "Taylor Swift Weight Loss and Fitness: How Marathon-Level Tour Training and Strength Work Support Her Stage Performances",
-      "outlet": "NTNU",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOUzJTX21oWVF2TGZDaFFHQzRFa2hpcUFGekZ2aF9QR1QxM3pidmxkWFlqc3RrbktHTGU3WTN4Y0lGU3FkQ250Qm1ENHIyZXRrY2NsS0ZhRklVMVhKc25sODJ4ZHRYelNQdndxdU9jTm1CQnFCYXdIMk5YSjJueGxYVjN4OEh5M2VzVWtldTlNZDF6MHdPZEdfLTF4dEZlOFAwNXFhQ0c4UVZwV1h3UjNucEppNUZFVHQxNDg1WjQzajhjN1F5NnRGZUxfeFMtUmFMS2ZXWW5ZQlZodUR1NGpIWHdudFlqdXBkQ3JONnVUb2N2dUhFXzdLVTlBYktPaVh3S3lvWE9iLUZ4MGlHU3VIclBPVllHMlhWUTNGV3lfbGFpeGFlMHJCN0cxLVZ2ZG9ONDdkcWh4Y3c?oc=5"
-    },
-    {
       "title": "Taylor Swift's 2027 Is Loaded: New Album, Oscar Favorite & 2028 Tour Reports?!",
       "outlet": "Yahoo Sports",
       "date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcngwT1BmQVdEZEFFT3lkOU45V3A1aUtrNVFIeFJNS0VWNzYtbjNmZjRZQV9raVZGb0FmaHFkR1VySjVqRHZqLVBYWC1Pd21aU25fTTNQSEd5YmQyXzZUaTlkUm1DMXM0N0xnc0xxRV9CZmVaZzlHeDNzamZPQzczdW5wVVVBNXFCbGZpYmJjYw?oc=5"
-    },
-    {
-      "title": "Taylor Swift’s 2027 Is Loaded: New Album, Oscar Favorite & 2028 Tour Reports?!",
-      "outlet": "BVM Sports",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUnBNeXVTWVpzcm1SN2RzME83blZhZzRnckJRNUpKeEZJLW5rVmJqMHhtQlh2YzJvWkZIZnhwLUVna0xDVW96NkdsUnF4Z2llR2FzcDc4VnpCS2EzT3poRDVvTy1SLWEzd0xUM1Y3S3lNM3Q4UVZvd01qWWZLOUY1TV93YVRFaFEwWkEtQUptVmFuNTBqbV9CS3FacWU4ZFJndnpYdlN3b1k?oc=5"
-    },
-    {
-      "title": "No World Cup, No Taylor Swift: What a Thin 2027 Mega-Events Lineup Means for U.S. Tourism",
-      "outlet": "Skift",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Bb1Q4Zi1pNGVCNDMyNjNKSkg2N18xRlFBU3EteGVBanJWREJ5ZUprcklTQng1b3N2ZUNYaXJhekgycV9UVVlMU19obmxhUy1fWTA1eG84NUdTei14eklNZ0x5WGhoYXFuRGJ6b19EbXJ3ZV81aWR0aUE4NkNwUQ?oc=5"
     }
   ],
   "timeline": [
