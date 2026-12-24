@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-24T13:57:39.100Z",
+  "generated": "2026-12-24T22:58:56.086Z",
   "artist": {
     "name": "Taylor Swift",
     "full": "Taylor Alison Swift",
-    "bio": "Taylor Alison Swift is an American singer-songwriter and video director. An influential figure in popular culture, Swift is known for her autobiographical songwriting and artistic reinventions. She is the highest-grossing live music artist, the wealthiest female musician, and one of the best-selling music artists of all time.",
+    "bio": "Taylor Alison Swift is an American singer-songwriter and video director. An influential figure in popular culture, she is known for her autobiographical songwriting and artistic reinventions. She is the highest-grossing live music artist, the wealthiest female musician, and one of the best-selling music artists of all time.",
     "bioUrl": "https://en.wikipedia.org/wiki/Taylor_Swift"
   },
   "stats": {
@@ -2361,12 +2361,6 @@
   ],
   "news": [
     {
-      "title": "Taylor Swift celebrates new nod for 'I Knew It, I Knew You'",
-      "outlet": "Geo News",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd0Y0WmUwS3NuMVdaS3l6THRBd0VhY1RfYjlqa3JmVkZzLTlIWFh5MU5xNVR6LXlzaGhGYnNSSlJGTnBLNGZqdllSRGJEOXFVMjJqYVdMb0xqRWROREFiMlE4NXFCRFhZQUNudlJGTGNCbXp5M3l5RE9rVzU1bzJ5akRBOHc2TC1yUkpXZjZKSHBZb00?oc=5"
-    },
-    {
       "title": "Taylor Swift Ring Speculation: What Fans Noticed at the Chiefs Game",
       "outlet": "Around Prague",
       "date": "2026-12-24",
@@ -2379,22 +2373,10 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VTVpFSTFaOHZ0REVwU09nZWRjeEUwU056a2h0dUd2WnF2aHExZUZseGVUY3JNc083Yk13dkI0dWRFOE1oeFlHbVQ3ZF81a1lwVGpPMWZZbmQ?oc=5"
     },
     {
-      "title": "Taylor Swift Gives Chiefs Broadcast Crew Cash Gifts After Game",
-      "outlet": "스타뉴스",
+      "title": "Blue Nile founding member Robert Bell dies aged 74 as tributes pour in",
+      "outlet": "PinkNews",
       "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQREdIREZ1cm5EUDV2NnFsd096NVNtUkdyUmNkQS1DZTZZOUMyTDMtZ2p3WXVyNENZRnV6SWdMWF9Xd0lodEpzNWl4RnI0Sm5IUDR0Q3ozR00zYjJ4RTRaRjI3TVBHTldWQkJjSUVYejZoOGUyUDE4?oc=5"
-    },
-    {
-      "title": "Travis Kelce Gets Sentimental About Christmas Traditions as Taylor Swift Baby Buzz Intensifies",
-      "outlet": "Heavy.com",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS0p6OVJBMVRHQmhNV3FoUnl2WjZzamJYeW5JdzFrQ2hkUS1peGIxNnN6c3hqa1M3QjNVaGtXUXEyc25hWURpYkllNldLZHUwdGVqaXR2SzBYOVZ4bDUwSjJ5VjNwYmExVEpSS1FVejFiNUJidjJOdGdXVEUzZmx5UzVYU09hY3otbUxzclphQ1BpUkVfRWE3SXV4aUQ0cjFtcVc0c0FsTQ?oc=5"
-    },
-    {
-      "title": "Holiday generosity? Taylor Swift gives out cash to stadium workers after husband Travis Kelce's team loses",
-      "outlet": "IndulgExpress",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMHI2SnoyaXZLOExyeEZUcWNHVkRDUHdHUzlIdFNRTUhxUDFpdnBhZ3ZacjJXY2w4ckt3bXBmNGNoNGdHV2VHeEREeUpFV3BlaXd4QjZibWNqY3RmMnJmcE5GX3gwb0xTV2lpa2VaTVFwUU5WQXZvZVRWODNZU3JmWEpvb19tQnNUU0dzSkFzdHRlZURQRU82RUhrejVrNHlySkRPeS16RlBjRUEwcG95TC1NUlBjRUdWMnNQZ0N3SW5WWW90LUZXc2cwNGI5NE1GcVR6RTNxYUItaGpDcTN3cU1wV1FMaVBGMUxSYkhFT3Qxa2luQXBRYWJZZw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuaDNsTDh2aVdlMHg3b0xXZExPRFhDYzVSMThkMHNlWU9VbGNHMFIzVlNEREtVTzBfNDlFdW9aWDk3elBaTU9fdjExWFRubGR3WEsyMmpTTlcxSW1QTkF3c3ZfcnE5LVRjZVNWSWQ1WQ?oc=5"
     },
     {
       "title": "Taylor Swift tribute band",
@@ -2403,28 +2385,40 @@
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RWF9jRmN6VGVlWlVKZVE1QjdTRjdvU1czVk9XcHVuZ1hfTkFHU21NZlJHUmlDd2ZwckdmNHdMeDdjR1lCOUxqOXQ0M2t6ZHY5ZTV2RlRvODM1MG5FX0sxRDNXWQ?oc=5"
     },
     {
+      "title": "Taylor Swift Walked Into the Arrowhead Stadium Announcer Booth After the December 21 Chiefs Game, Then Reportedly Handed the Crew About $800 in Cash as Christmas Gifts",
+      "outlet": "FODMAP Everyday",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPdHNSOVpEU0pqcWhoeFByaC15dVZ0TGhIaGw2ck9UMnRoQVVKZThCTHVVSlJSNjZBaHR2dGZMZTc0eUJvSzZiRUpwbmpCeGFHMHFYbHJtRENpOVpCaG9BaW1jLVhjR3RjU3F3TzNENHdOcF9TR05aOFE4VzRqUW11aXk4Z2RPZHkwNDd6NG9kaGdwY1o2dXJTYnRpVTZVX3Rwa1dVTjQzWGNpWmkzUG54LS1zR3oyU1ZUczVLbzdBMTRWVUZXM1NDTDBDU3Z3RmRqaFBRMU84TVp6andIVkdfU0ZySzRlU3duUlFKeHFlMElNU2RBcjFPdDlkNE1KNUVMcmx0TlpOUWdEOWZnekVHNUlVeWJZUEhuUmxKcjZ3TkxPME0?oc=5"
+    },
+    {
       "title": "Taylor Swift tribute concert",
       "outlet": "kbsi23.com",
       "date": "2026-12-24",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WM1JNRDRDWXlwS2F2RkhrLUI4S0tRZ2c4WFFvT0hqZmdDZlhtTjY2Rm1qbFFoV0ZubUFKajhsRTNHUGNpS0lEWkh5T1YtSjJZaC0wdVhqQXhVekFsd01VVENVaWp2bkk?oc=5"
     },
     {
-      "title": "Taylor Swift Inspires the Nike Caitlin 1 “Friendship Bracelet”",
-      "outlet": "dscene magazine",
+      "title": "Holiday generosity? Taylor Swift gives out cash to stadium workers after husband Travis Kelce's team loses",
+      "outlet": "IndulgExpress",
       "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNHFKQjIwQV9pbzFWVkVQTDZqZjZPZXRDU2Y0VjNfbHo3bnc1cjhYZ2F4TF85blhqWERjVnUzcy1FYjN1SFdOcDN3Q3RwMTlYelNsYmgyNXdnQ3ItQ0RIODBRaGcyQlNjczM4NldabS02ZG1RWkJGSVFLc2JHaW5KMw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMHI2SnoyaXZLOExyeEZUcWNHVkRDUHdHUzlIdFNRTUhxUDFpdnBhZ3ZacjJXY2w4ckt3bXBmNGNoNGdHV2VHeEREeUpFV3BlaXd4QjZibWNqY3RmMnJmcE5GX3gwb0xTV2lpa2VaTVFwUU5WQXZvZVRWODNZU3JmWEpvb19tQnNUU0dzSkFzdHRlZURQRU82RUhrejVrNHlySkRPeS16RlBjRUEwcG95TC1NUlBjRUdWMnNQZ0N3SW5WWW90LUZXc2cwNGI5NE1GcVR6RTNxYUItaGpDcTN3cU1wV1FMaVBGMUxSYkhFT3Qxa2luQXBRYWJZZ9IBiAJBVV95cUxPQ3A5b19fOXMzaGpJNVlWZ01Va3E1UzlZaHY3ZnFsLXRoUm5GMDJBVGdMRlZxaThtYjRvLVdreU4xWmYzYmtvT3ZrY1RDbGZocXdfVjY2SGRjb2ZuYi1uUVMtUTA4OUVmZXBuOS1PeWJoX0tPTUFfWld5ajRJNi03Q0RhSkgxdEt6X2JSY2VNWl9Uc0ozakhXMXN5VTlLMzh2bUkyNUtPS3NXTHlWY2pWLWxXMjhQd1RHakZjaFJlMzh3b3BDRUxPNl9EMVBudjJZU1o5ZDNBc3g2STNjR25BWHQ5MlUzODM0dDhDdFY2Yk5IS3lBZWg2TkoxdHRhVFZwXzAzQWF0Tlo?oc=5"
     },
     {
-      "title": "Blue Nile founding member Robert Bell dies aged 74 as tributes pour in",
-      "outlet": "PinkNews",
+      "title": "Taylor Swift Wore a $2,400 Cashmere Coat in Her Signature Shade — Copy It for $58",
+      "outlet": "Yahoo",
       "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuaDNsTDh2aVdlMHg3b0xXZExPRFhDYzVSMThkMHNlWU9VbGNHMFIzVlNEREtVTzBfNDlFdW9aWDk3elBaTU9fdjExWFRubGR3WEsyMmpTTlcxSW1QTkF3c3ZfcnE5LVRjZVNWSWQ1WQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN1VZLXFzUzYzRmtvb1hnUFZyU3dlbEpwMEwyMVVJUlBCQ08wZ3M2elJKRUo2ODZOM1BNbWdRTEtQUVJiMkZtVFJvdHhyYW5wUWV5RVhMME1fTDR0MVNXUWU0clBjNFR4RzZmdHRCWk9Ea3FzelBMS1ZOMzRzUUNTaHBYV1E2U0J4MXpLbzZXZkhCM0U?oc=5"
     },
     {
-      "title": "What Do You Call a Group of Taylor Swift Fans? Even Their Nickname Is Part of Her Business Empire",
-      "outlet": "Parade Magazine",
+      "title": "Announcer's Booth Gets a Christmas Surprise as Taylor Swift Hands Out Cash to Chiefs Game Crew",
+      "outlet": "Sportsnaut",
       "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU3ppcE82RDZyUUk4Z2dIRldydUMxTmNBaGNyczNoRDNjZUt1MDdVdXFmYmZBTWdCbHgzMjNyU3dtbXNRZFhURF91MUpZOWowSHNHMmQwWGJaUzdFZUtCNl9KcWxEQjdpYlRYeWpWMGpSY2hvWWtkUG1jeWhLdGUwazhhbWFBV2hIOW5ob2xnY0hvZFJhaEJuY3BWbGlhbFhteWxIdUlaTXUwWGVPUWwtM1pSV2pPMnJZMENFdFVuaXlzMG45LUcxbQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbG11TVhqcHlLeXVlVG91VUh4RTVlTzQ4RTh1c0NwcGNMdUhKaWY2dDBYSFZtNl83NkJaWWZuS0dDUzNxQkJrSm50aU92TC01TDBFZVRpNzFyQkhoWi1hNTBWbEo3VjdjQk41cHQ1Z3NQRlZleFdFcFRraVZFNFMwMVNSekRUVU0?oc=5"
+    },
+    {
+      "title": "The best red carpet outfits of 2026: Zendaya, Taylor Swift and others",
+      "outlet": "www.dukagjini.com",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObl9sSlNrZDFHY3VTUVNiUlh3SGVXMHBJT2dhM3ZVMzZxZGN5VWpScW9zMzh0U3BhOEItN3hXcFQ2aGh5UnZkTl9ueFItcW5PNkVlR1hVTlQtZkxGeGJxTElLSnpyVWpnaVFiOFNVTUh6cG1WSU5NRlFlaERxdHB5OU9zZ0t6eWpOdFE?oc=5"
     },
     {
       "title": "Taylor Swift surprises Kansas City stadium staff with Christmas tips",
@@ -2433,10 +2427,64 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGhnMTA5VVM5Sm5DeXhjNUhWaWJpZC1UUlMtNGctQmhwN3VFQUFYbURhU2cwd05rY2FGYUx4ZDBNTVlKb3I2eGREVUZ2WUl1c1ZpOEQzUGxISUxDUERadUxEZ280YTNHNEdLVHJTOXczZjBBT2k4ZTBQVHJqQjlBazI0Ym5zNTBTeEVaQnlBR0NZQmVjekNJdExIYU9DNDZlVWw1Q1hjb2poWjJaLWgyY3FJXzJSZw?oc=5"
     },
     {
+      "title": "What Do You Call a Group of Taylor Swift Fans? Even Their Nickname Is Part of Her Business Empire",
+      "outlet": "Parade Magazine",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU3ppcE82RDZyUUk4Z2dIRldydUMxTmNBaGNyczNoRDNjZUt1MDdVdXFmYmZBTWdCbHgzMjNyU3dtbXNRZFhURF91MUpZOWowSHNHMmQwWGJaUzdFZUtCNl9KcWxEQjdpYlRYeWpWMGpSY2hvWWtkUG1jeWhLdGUwazhhbWFBV2hIOW5ob2xnY0hvZFJhaEJuY3BWbGlhbFhteWxIdUlaTXUwWGVPUWwtM1pSV2pPMnJZMENFdFVuaXlzMG45LUcxbQ?oc=5"
+    },
+    {
+      "title": "Taylor Swift surprises Arrowhead Stadium workers with Christmas cash",
+      "outlet": "Toronto Sun",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYm5HeE5GUkJabFUtY2pzRDFmM2s2TXk3MDBCa21iZGR6cXNsVGJsM3piZ19ZTXV3UmM5YmpIaDhZbjF5VTlmT2dxWDRzRU9tZjhicmVoQ0NYOTVNMmN0YUdiOV9mMVd6M2Q0ZExfajhXLWdpal8zeEdCR2Zsa0NCUXFWNWwxN3RLM1pQcmFQeG9jLXRRbkVlVjFuMTFPcUo4U1NZ?oc=5"
+    },
+    {
+      "title": "Taylor Swift got crazy after the Knicks came back and won Game 4 vs the Spurs",
+      "outlet": "NewsBreak: Local News & Alerts",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOFNQU1A3RzNxRXQzSVpiN0Y4djd5bmhFUWlHTmJsU1FiRHdUN0lRU3hzdDBINU0yRDQ5YUY4N1p5WTZQZno0N2Fyd1pDdWpTM3VYR3hrSGhIaXRaZXBDLW9paGltNjdTNVZkUExIQUVuWlJiLUZWQXBXSjBMLTNRRmdWVk1GZndqLTlYczBMUmc3RlhhYkt2UEpKNVJUSDdKajVic0VnR2JtclRkZUx3aFdSUENQbEhpRHN3YlhtY2lScnJ0UVB1ZEowTWY0cFp3b2tRU3NSQk5YWEdH?oc=5"
+    },
+    {
+      "title": "Taylor Swift Inspires the Nike Caitlin 1 “Friendship Bracelet”",
+      "outlet": "dscene magazine",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNHFKQjIwQV9pbzFWVkVQTDZqZjZPZXRDU2Y0VjNfbHo3bnc1cjhYZ2F4TF85blhqWERjVnUzcy1FYjN1SFdOcDN3Q3RwMTlYelNsYmgyNXdnQ3ItQ0RIODBRaGcyQlNjczM4NldabS02ZG1RWkJGSVFLc2JHaW5KMw?oc=5"
+    },
+    {
+      "title": "Taylor Swift gifts Arrowhead Stadium staff $100 bills after Chiefs loss",
+      "outlet": "HELLO!",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRE1Tb0pHVnhQTlZ4SnZwVG9QN3BTSEh0S29yNXJkZ0VrY0dWQnc2T0YwT2Y2QkZuSmxHWlJYZ3ctbEV2bUFnNHZSQjEtRFIyak5qS3lFeGQ1Q0hxWlFLUUQ3RjRxYU9FOEktVjRCUXpudDcxalYzTFYtVUJvLTFKUmdWMEJlZUZKS2VuQ3Jaal9mcVR5ZVZjc05XQ1BaSG8?oc=5"
+    },
+    {
+      "title": "Taylor Swift Fans Force Writer to Relocate After Harassing Her Over Article",
+      "outlet": "Yahoo",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOODBJRkM2b3hJcHlfWE5Xd1c1UDh0bFpzbHh6Y1ZkWlNCNk1mZnBBbzNvYlQxcnNCU1BvVThScWJ6N3JSSDhKamsyTk5FcHhRbDVOLWRnRUwzMnZMc29tc2FLMlU4dmVEZWtiWVF5bkVkclJpczZQZ1lWc29IQnZFTDRfSGlfdnJoX0dqTk9qUDhuWERWRHpwcUJfWmJyYmlIVnc?oc=5"
+    },
+    {
+      "title": "Taylor Swift doles out holiday cash to Chiefs stadium crew",
+      "outlet": "Marin Independent Journal",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd3ozVExLeGFHM0xZbEcweWstRVJ5NnFZYW9yQ3JwRmpUaXBPbGZSOFF6a19UUWxjenIzNWdCY2JQb1dEUzRkdE5yUDI0XzRJS2pEOXR4YnVpODE5aDJJNnJ2bVE2SnBoV0h2Z2FNVktweG5lbjRRdTZ2akszUG9TT1dpWUg0MXBDbGwxaUxnSHg3OGNHRlJ6VXM3RnbSAaIBQVVfeXFMUENMaWdmZXhsbG5yN0V0V0VCMnB4WUJPNHpDOWxnSXRWbF9mVWR4U1lIR1hBN21ONW1kRjFzblUxTU15WldnZ2Y4VzBuWWI3TkZLWEV0eElRemprQ1ZlZjFFTE00cHJVNGluVVJPNWpuakNnTXV2ZUpnbTBpb0ZHSkg2SVFhN1I0aG9FZzNqbnNGb0hHbDNoR29fVG5EaENVeVZn?oc=5"
+    },
+    {
       "title": "Taylor Swift & Travis Kelce Top 2026 Celeb Weddings — Who’s Saying ‘I Do’ in 2027?",
       "outlet": "extratv.com",
       "date": "2026-12-24",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOckkwUzZiZDhPOHN5TWVqQ1Z2YjBUUXB4ZHFTbGxFYkNNY1cycC1VOWdmUU9UWEpxOXhMa0JSVVEwZ3BoLUdKeVphbjRsd1RCZW5BRm5hUV9LSVRiZHVmYU95a05sLUZNd215MEJxOFlYNm1VektFaEtWaHFZTTJmXzRLRjhUR2RfM2lWNk5xTlRxc2lOc0JfVWVsOWZtYjdKYXhHUm1ObjdDakNTd1RpYg?oc=5"
+    },
+    {
+      "title": "Taylor Swift Surprises Arrowhead Stadium Workers With Christmas Cash Gifts",
+      "outlet": "95.7 BEN FM",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeTRzTmJETHhfOWpiMHBSSVB4M3NDU0JHUUItTlpjbGtEeDYtSUNkcGh1aGdoUjN6MmlXLW1sa0NuYVh4anlyRUxfOEhGVFRBR2ppU0VkNFBGeGJLZ1YwYVZ6RkVaank1RGZWbHJObW9WODhvT3dpU24yTGl4bDljV3BJcXRXSDJSUHN3ZHRDVG1MZVFyX1RpUXprQUY4VEZyb01IV09rQ2ZXd00?oc=5"
+    },
+    {
+      "title": "Taylor Swift surprises Chiefs stadium workers with $100 bills after game",
+      "outlet": "NBC Los Angeles",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWXNQMTIxXzBkTXhJZW9ERHVkZExrMDY1ZlhwU3hvRWpTc1J4MXgtemhHcTI3WE5Wb2NMSFFDc3lPV2NQRHFhZHgzbmRUQWVfUW1uY2FoeFVSbUplQnlTOS1GNHptdjd2M0hBbjgxdnBSWnZvYVVXUXEwQ1RvYjJXS2FjNnVZOWlkRVNrZllsbnk1M0VKVDlmV0tOaThKWkxLTlJrczhVOElYNVA4NTd1b1BrcVZNWkU0aWFhTlZJY21CeXBvd2ZuNWNaNldtNkFkV1RqaNIB3AFBVV95cUxPeDlCeEhNay1vNlhFRURGT2djdU5rSlRVcUIxc2NpSE9TazhaTmg0UnZjQUxfem1RSkQ3T2VWVlRuM0VCa0dpa0xFajRNMTFfYkdMSVdITHMxZm5jQkh2STZub09HWWx1QTR3TFZoc1AyQVlpbk01RUV5dnNGRGwyeWtzT0NTOVVjSU55ZVJyOHQ1dmQwd0NyUk9PZlFDNHZSU3A0U2pZQUozaVNBRWNhLXhjOGdWZnpkUzZqRFZSMzBMT0pPTkZiUkpWZ1E3T0lNd1NaWGs0X0s2MEdS?oc=5"
     },
     {
       "title": "Predicting What Taylor Swift Will Wear to Her First Oscars",
@@ -2445,68 +2493,20 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONnhObXBMUC14ZkM3enFBbGt2RVlxMFVMTjVCd09mWEJVeFI5aVNVMGZwNkJUY282aWl0YzVuY204QURseERFczgxbHdUcDBqRk9yelFMWUlFOEd6U3czSW9RdkdlRXFnTnNxUXFxVDMxNGVCTmluRVU5MWpMcTYxZlRQMkN3cGRqbzBFV0Rra19WY196?oc=5"
     },
     {
+      "title": "The best red carpet outfits of 2026: Zendaya, Taylor Swift and more",
+      "outlet": "Page Six",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VdUxMZEF5RVVxYnZfR3RqdzdoMTR6ejNfWWpkYjM0WE82S0VRc044bVJfS3dtZnUyRGMzSFhBcXRjRFN6MjhLVzYwMjVFcXpBLVZpRWJPZDZIUnNNWGN6TXNtTmh2Zw?oc=5"
+    },
+    {
       "title": "I’m Wearing This Unexpected Color for New Year’s Eve After Taylor Swift and Selena Gomez Matched in It",
       "outlet": "People.com",
       "date": "2026-12-24",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUlZjcDRFeUlVNTlPQXlzdjNQQ0FiY1E1TWFFYlVsMkF5OXpoX3dNNW1wVlNZWWZTQl9taG15R2ZjS25pcmdHNDNrVmF1ZmZOcWEyQW51bXY2ZmR5dzBEdE5vMm16b2NhbXhmbXUyUDFjYzd4OHI3OTQ2VUtzVDJzeXBaYUxRNkhDMEQ4MkszcVpnWVhvZnc?oc=5"
-    },
-    {
-      "title": "Taylor Swift’s Early Christmas Gifts Revealed Days Before She & Travis Kelce Celebrate 1st Holiday as a Married Couple",
-      "outlet": "StyleCaster",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTEJoZERIdEtWbnJUcGNGYzlkXzY3SUVSSXZBQzYyUzZnV0d1TGpoVE1LTlFDazFSNnE1WkdpZS1HbmIzc3lzam0yYTFWeDA5RE0weFVGSkJZa1NRT0ZKcDY2VWFUcnY5ZVVSSE45N0VTSXVER2Z4QVBxMU9xZXBYeFltVk5VQ0ZKeXVNSngzMFNodmRPNG5HVw?oc=5"
-    },
-    {
-      "title": "Taylor Swift spreads Christmas cheer at Arrowhead Stadium with gift for Chiefs’ announcer crew",
-      "outlet": "Yahoo Sports",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMGN3Y21MaldmVXQ0SDBKTkljMmVLdTRhUm90MGxSaWprR3I4a0d4ZE5HVXBTRUNEQlNrbnB6SE1OTUFLdEt6bVhDZHN1Y0JPRlBwbEs4OVF5aDhaclFSMkVJZ0trWlpHUU84ZHVIQ09Kd19oVFFyNVBKbS1Xem5pektKWmdjUkV0RHN2enluMXVPOHc?oc=5"
-    },
-    {
-      "title": "Taylor Swift makes surprise gesture towards Chiefs’ Arrowhead Stadium staff",
-      "outlet": "Yahoo",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZmJsWHNtUW1sSmdOV01oTzZwWmZIMVI2VjFCSmVITVJHeFFnZks5cnJRd2p0MVJGVklFVWJiMl9sV1pNdjhVMU9BX2RQVUM5ZjZlaTdLRExNVTZDbnVUZmtDc0lVVEdSTV9tRGFhWFJPcEc1cWVsOHdzbW1jMDFfUXhrazlDUkExVXJIdnQxeVZDSVpWdWl6WGNzS281aTV5R2ZaeEtFVzU?oc=5"
-    },
-    {
-      "title": "Taylor Swift’s Chiefs celebrations spark fresh pregnancy speculation and divide fans",
-      "outlet": "MARCA",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTnJjVlN2SVF4VDI0SUVhNXVqOFJRTDI4Q2lEck53aERIcUtCOFA3d2RaRWVkYXlhUTlveHVJOXVoaEY1c2lVM2VKNnZEOXFfS2RVVk54MXpFZFpvaWY5UkpEZ2VHcXFHRlRFTXZRWTlPNDJCR2RHQ2g4c0VFNk9sNE9TeUlNcldyVUw1SEUwOVlUVWo2dHFWS05HZEhUa3hZVlo3TGJ6NWQ2bTVldS1OTm1xUjhlcGNnOUNiREowajNySmlEQ1VpSTRDNFltQnRWR3F3eWM0TmtLTWlFbWwxLXJjdGpWcGc2T1HSAeoBQVVfeXFMTWZUWXpoRXJWVWpFTUhUcG5SYUtSZ3pNUUZlTU5xS25wLTJGVzVTaUc5YlRJRlp5TkR6eklfZWZSQURsZjdmWEF0Z09YbDV5Mk0yYm1uSC1ZM3JMUnBTU0RkRFF2d1lvNDN2N3JZZnAtU3gzLUtxUlZqbk1UUW1pMmVNNnpDTGlnamdJalU1dG1JWF9hM1NqNUN1c09oMXB0ZTlUWXFDamJWNXc3VTN4YW5lOHUxSFd1NDRoZ29ZQUNwd19WQTRvWUhBS1MzSmZpTmh4RkNhQS1SS29scjJVb0QxbjJpTXhlSy1R?oc=5"
-    },
-    {
-      "title": "Taylor Swift Surprises Stadium Workers With Unexpected Christmas Gifts After Chiefs Game",
-      "outlet": "Yahoo",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSlgtNDQ5eURrdDRhSkZYMFUwVmxMbFdXX091elFDLVRSTUZ0aFd0aV9sc0ZabEJaTlNQR2w0eU9vNGxGMTRjUUtEWWdLUU4tQ3hKdXBSWWpESXlNYlhmN3hlN0VxT0NSRzlCT20wZUxrelNzQURCenJzQkFsMWVtMVFna1FQTWVKdzVkTE1YSnVfY0N1NWROdWY5anlyZnJCX2xWUjFWM1JDemJm?oc=5"
-    },
-    {
-      "title": "Taylor Swift doles out holiday cash to Chiefs stadium crew",
-      "outlet": "New York Daily News",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV3JwMkd2WW1FbjlNaU5zYjFFV2pmbE9LckFUWWo3ZDdhb2hCM3pob0RVWU9vZzUwcjNFV0JfcXlmX2JBY3IzS2FvNmk5NU1sN1VVTXhjNlQzRVpPcnowUzBWankwQ2k2OFNQWVM2dTlnTzBxOUJxamFFTmtWbkFQM0syTUNQY0FPT0JKMndlVTdGLV80dDBvWGNSVjR4LVJhYnc?oc=5"
-    },
-    {
-      "title": "Taylor Swift surprises Arrowhead Stadium workers with $800 Christmas gifts, and she personally thanks the crew for their work",
-      "outlet": "Operation Sports",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSGRIN0hPb1FOMkNBOU8zdXlBeDlmU0ZQdXhmcWQtbE9vNkFCWElCdndna0E0b1NnSDF6R0lZMmlINERGRG9IVXNIS1VDY2l2bVVRcHBjUmo0SEtBNXZ3OTBaVGhFbjh0dTJEZGVFNVFLME5WX1pmaWpzREEyQUxpeUlMSDEwTWMxeU9rMEZfMU5JSG9HWUhTT3pqcGFJRkotaFRYd2pUYUxiVkt6RDNkT0VqMy1qSVd1NzgzZmw2U2VHT2c4eFRZdmJBWGxhb2NHckNsVGp6cmtoRloyanhOUldCQkxpeFl4U3JRRA?oc=5"
-    },
-    {
-      "title": "Taylor Swift Faces Second Lawsuit in The Life of a Showgirl Trademark Dispute",
-      "outlet": "CelebrityAccess",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZzRTQVcxU0NXNUJXOGMzODE1bVB5cUs5VXNHbGRZTFlfMkEwVVVtSk9uZmJ1aHZQeVk5ckVGNUc4bmI0ajQ5cHRjODVLU3BFNnVSMmdjWnFjX3VvbkhXZm9hU1R5RUtUVWpDZmt4aVd2TUY4M05sNUx6ZmFLN1AxVTd0WnVMbGVRU2VXTTUzUWlndVBKQkx5MUxMa3lmX2RhaXM0Z3YyRDlvdkltMEQ5THl5RHhsYzBM?oc=5"
-    },
-    {
-      "title": "Taylor Swift’s generous Christmas gifts for Arrowhead Stadium employees after Chiefs loss revealed",
-      "outlet": "Yahoo Sports",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQW5tMlJ4MWN6TndRYy1DcWtDYnJOLXJTenQ5VFRBTTByQW0tbHZKTVdmOVlIZHhxME41NHhJQ1FyZklXRHRzSWpPRDdyeGtxUEFQdW4zWW01YXpzdU1nZEpDU21mT2IyYWQzWmx4cVMwOEpiZ2VlQzdzeFM3ZF80T2xCNlc0UHBseXhldmdvWjl3OXpa?oc=5"
     }
   ],
   "bio": {
-    "extract": "Taylor Alison Swift is an American singer-songwriter and video director. An influential figure in popular culture, Swift is known for her autobiographical songwriting and artistic reinventions. She is the highest-grossing live music artist, the wealthiest female musician, and one of the best-selling music artists of all time.",
+    "extract": "Taylor Alison Swift is an American singer-songwriter and video director. An influential figure in popular culture, she is known for her autobiographical songwriting and artistic reinventions. She is the highest-grossing live music artist, the wealthiest female musician, and one of the best-selling music artists of all time.",
     "url": "https://en.wikipedia.org/wiki/Taylor_Swift"
   },
   "tour": {
@@ -2534,7 +2534,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WM1JNRDRDWXlwS2F2RkhrLUI4S0tRZ2c4WFFvT0hqZmdDZlhtTjY2Rm1qbFFoV0ZubUFKajhsRTNHUGNpS0lEWkh5T1YtSjJZaC0wdVhqQXhVekFsd01VVENVaWp2bkk?oc=5"
     },
     {
-      "title": "J. Cole’s R100m concert boom reveals SA’s live-music gap crippling mega tours",
+      "title": "What J. Cole’s record concert reveals about SA’s live music economy",
       "outlet": "Daily Maverick",
       "date": "2026-12-23",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQy1rbnRPQ1pVUFFfcjBsRDJ5UEZyTldYUUVTa3VlcGZWM04tdkR2YmI5bXphWUFiek8tdVA2RzR0T01qa3hyVHM3TVdtelZoczNMdWdnbW0zSEFzb0YxUHRWVjYxeDA4cERaa0Z0R3BmVkQzV0FNVmRrQmhVd0YzdlhDVlNsT05td2s4c3NkRWxXQ2YydGZuOTBpQWtySlBpTDJZYjlKMzc3Z3hUT19kU1JIdVdYZFB3UHJlZ1pzdkZ1eW5N?oc=5"
